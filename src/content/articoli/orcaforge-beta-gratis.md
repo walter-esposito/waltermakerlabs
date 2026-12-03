@@ -1,0 +1,123 @@
+---
+title: "OrcaForge beta: stampa 3D, CNC e laser in un solo programma gratis"
+description: "La prima beta di OrcaForge, il programma gratuito per chi inizia: stampa 3D, CNC e laser guidati passo passo. Cosa fa, cosa è provato e come installarlo."
+categoria: stampa-3d
+tipo: progetto
+pubDate: 2026-12-03
+cover: ../../assets/orcaforge-beta-rilascio.jpg
+coverAlt: "Copertina: OrcaForge beta, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
+tags:
+  - "orcaforge"
+  - "software"
+  - "open source"
+  - "stampa 3d"
+  - "cnc"
+  - "laser"
+draft: false
+---
+
+**Oggi esce la prima beta pubblica di OrcaForge**, il programma che sto scrivendo da mesi per chi ha
+una stampante 3D, una piccola CNC o un laser e vuole *fare delle cose*, non imparare cinque programmi
+diversi. È gratuito, lo resterà per sempre, e il codice è aperto a tutti.
+
+[**Scarica OrcaForge 0.1.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+&middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/orcaforge)
+
+## Perché l'ho fatto
+
+Chi comincia con la stampa 3D si trova davanti uno slicer pieno di parametri. Chi passa alla CNC
+scopre che il CAM è un altro mondo, con altre parole. Chi prende un laser deve imparare un terzo
+programma. Ogni macchina ha il suo software, il suo modo di collegarsi e i suoi termini.
+
+OrcaForge parte dalla domanda opposta: **cosa vuoi ottenere?** Un portachiavi, un'insegna, un pezzo
+di ricambio, un'incisione. Rispondi a poche domande e il programma prepara il file e lo manda alla
+macchina. Chi arriva dalla stampa 3D trova la CNC spiegata con le stesse parole, e viceversa.
+
+## Cosa fa
+
+**Stampa 3D**
+
+- Prepara le stampe con i profili ufficiali della tua stampante: sotto il cofano usa
+  [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer).
+- Generatori pronti: targhe e insegne, portachiavi, sottobicchieri, biglietti da visita, QR code in
+  3D, foto in rilievo o a colori.
+- **Pupazzetto da foto**: dalla foto di una persona un pupazzetto a colori con la testa grande, con
+  capelli, barba, occhiali e vestiti scelti da un kit.
+- Stampe multicolore, calibrazioni guidate (temperatura, flusso, retrazione) e, sulle stampanti
+  collegate in rete, invio, pausa, fotocamera e timelapse.
+
+**CNC**
+
+- Percorsi utensile da disegni DXF e SVG, spianatura, circuiti stampati da KiCad.
+- Idee pronte: scritte con la fresa a V, portachiavi, sottobicchieri, taglieri, vassoi, scatole a
+  incastro, puzzle.
+- Sulla Makera Z1 Pro: controllo manuale, luce, soffio d'aria sul pezzo, ionizzatore e fotocamera.
+  Prima di lavorare puoi fare la **prova in aria**, con la fresa alzata e il mandrino spento.
+
+**Laser**
+
+- Incisione e taglio da disegni e foto, scatole a incastro, idee pronte, prova del contorno.
+
+In tutto la pagina *Cosa vuoi fare?* raccoglie 34 strumenti guidati.
+
+## L'intelligenza artificiale gira sul tuo PC
+
+Alcune funzioni usano modelli di intelligenza artificiale: ritagliare il soggetto da una foto,
+stimarne la profondità per un rilievo, ricavare un oggetto 3D da una foto. **Girano sul tuo
+computer**, si scaricano solo se li usi e le tue foto non escono di casa. Niente abbonamenti, niente
+cloud.
+
+## Cosa ho provato davvero, e cosa no
+
+Preferisco dirlo chiaramente, perché è una beta.
+
+| Macchina | Stato |
+|---|---|
+| Snapmaker U1 | Stampe complete |
+| Bambu Lab A1 mini | Stampe complete |
+| Makera Z1 Pro | Collegamento e comandi provati; una lavorazione completa non ancora |
+| Laser | **Mai provato su un laser vero** |
+
+Oltre alle macchine ci sono più di 1400 test automatici, che controllano il G-code di CNC, laser e
+stampa 3D. Il laser però è il punto debole: **non ne possiedo ancora uno**, quindi il G-code laser è
+controllato solo dai test. Se hai un Mecpow X5 Pro o il modulo laser della Z1 e vuoi provarlo, parti
+con calma: potenza bassa e prova del contorno prima di tutto. Poi raccontami com'è andata.
+
+La Z1 Pro è quella dell'[unboxing](../../cnc/makera-z1-pro-unboxing/): la prima lavorazione completa
+con OrcaForge sarà il prossimo passo.
+
+## Come installarlo
+
+1. Scarica **OrcaForge_0.1.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+   (Windows 10 e 11, 64 bit) e avvialo.
+2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
+   ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
+3. Al primo avvio una guida controlla che ci sia tutto. Per la stampa 3D serve OrcaSlicer, gratuito,
+   che si installa a parte: la guida spiega come.
+4. Se Windows chiede il permesso per la rete, consentilo: serve a trovare le macchine collegate in
+   casa.
+
+Per ora c'è solo la versione per Windows. **macOS e Linux arriveranno appena si esce dalla beta.**
+
+## Gratis, per sempre
+
+OrcaForge è software libero con licenza AGPL-3.0: puoi leggerne il codice, modificarlo e
+ridistribuirlo. Nel programma non ci sono pubblicità né link di affiliazione. Si appoggia a molti
+progetti aperti, da OrcaSlicer a Klipper, e l'elenco completo con le licenze è nel
+[README su GitHub](https://github.com/walter-esposito/orcaforge#progetti-di-terze-parti).
+
+## Se trovi un problema
+
+È una beta: qualcosa non funzionerà. Segnalalo nelle
+[Issues su GitHub](https://github.com/walter-esposito/orcaforge/issues), meglio se con una foto o il
+file che hai usato. Mi servono soprattutto le prove su macchine che non ho.
+
+## Come sostenere il progetto
+
+Non serve spendere niente: **iscriviti al canale [Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
+dove provo le macchine che uso davvero, e metti una stella al progetto su GitHub.
+
+Se vuoi contribuire attivamente e far progredire il progetto più velocemente,
+[**abbonati al canale**](https://www.youtube.com/@waltermakerlabs/join). L'abbonamento è facoltativo
+e non dà niente in più nel programma: OrcaForge resta uguale e gratuito per tutti.
