@@ -1,9 +1,10 @@
 ---
 title: "OrcaForge beta: 3D printing, CNC and laser in one free program"
-description: "The first beta of OrcaForge, the free program for beginners: 3D printing, CNC and laser guided step by step. What it does, what is tested and how to install it."
+description: "OrcaForge, the free program for beginners: 3D printing, CNC and laser guided step by step. What is new in 0.2.0-beta, what is tested and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
+updatedDate: 2026-12-07
 cover: ../../assets/orcaforge-beta-rilascio.jpg
 coverAlt: "Cover: OrcaForge beta, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: orcaforge-beta-gratis
@@ -17,12 +18,55 @@ tags:
 draft: false
 ---
 
-**Today the first public beta of OrcaForge is out**, the program I have been writing for months for
-people who own a 3D printer, a small CNC or a laser and want to *make things*, not learn five
-different programs. It is free, it will stay free forever, and the code is open to everyone.
+**OrcaForge** is the program I have been writing for months for people who own a 3D printer, a
+small CNC or a laser and want to *make things*, not learn five different programs. It is free, it
+will stay free forever, and the code is open to everyone. The first public beta came out on
+3 December.
 
-[**Download OrcaForge 0.1.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+> **Update, 7 December: 0.2.0-beta is out.** It brings the multi-object plate for 3D printing,
+> interlocking bricks, the Makera Carvera and Carvera Air, and photos inside crystal with galvo
+> lasers. The changes are [below](#whats-new-in-020-beta).
+
+[**Download OrcaForge 0.2.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/orcaforge)
+
+## What's new in 0.2.0-beta
+
+Released on 6 December 2026. If you already have 0.1.0, install the new version over the old one.
+
+**3D printing**
+
+- **Multi-object plate.** Put different objects together in a single print: for example four
+  different bricks, a sign and a stencil, or your own STL, 3MF and OBJ files. OrcaForge arranges
+  them by itself for your printer's bed. Whatever does not fit goes on a second plate, never off the
+  bed or lost. The ideas have an *Add to the multi-object plate* button.
+- **Interlocking bricks**, compatible with the most common ones: bricks, plates and tiles from 1×1
+  to 8×16, with an adjustable fit from tight to very loose.
+- **A catalogue of 179 interlocking parts** with their part number (3001, 3039, 1751…): tiles,
+  slopes, wings, curves, baseplates and round parts. Making them needs
+  [OpenSCAD](https://openscad.org), which is free.
+- **Easier timelapses.** The send page shows only the video of the current print, and in the
+  archive videos play only when you click them.
+
+**CNC**
+
+- **Makera Carvera and Carvera Air**, including the laser module: connection, axes, light, vacuum
+  or fan, compressed air, tool change, probe and files. I checked every command against Makera's
+  official firmware.
+
+**Laser**
+
+- **Photos inside K9 crystal.** The photo becomes thousands of dots inside the block, flat or as a
+  3D relief with the depth estimated by AI. There is a front and side preview, and the program
+  works out the focus inside the glass.
+- **Direct connection to galvo lasers** with a JCZ/EZCAD2 board (such as the ComMarker B4 and UV
+  and green lasers) over USB, **without opening EZCAD**. A guide explains how to switch the driver
+  and how to go back, and the outline can be traced with the red light.
+- **Which laser do you have?** Three new Academy lessons on colours and nanometres (blue diode,
+  fibre and MOPA, CO2, UV, green) and on which materials work with each laser.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta) (in Italian).
 
 ## Why I made it
 
@@ -41,7 +85,8 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
 - Prepares prints with your printer's official profiles: under the hood it uses
   [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer).
 - Ready-made generators: signs and plates, keychains, coasters, business cards, 3D QR codes, photos
-  in relief or in colour.
+  in relief or in colour, interlocking bricks and a catalogue of 179 parts.
+- A plate with several different objects, arranged by itself for your printer.
 - **Figurine from a photo**: from a photo of a person, a big-headed colour figurine, with hair,
   beard, glasses and clothes chosen from a kit.
 - Multicolour prints, guided calibrations (temperature, flow, retraction) and, on networked
@@ -54,11 +99,13 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
   puzzles.
 - On the Makera Z1 Pro: manual control, light, air blow on the workpiece, ionizer and camera. Before
   cutting you can run an **air cut**, with the bit raised and the spindle off.
+- The Makera Carvera and Carvera Air too.
 
 **Laser**
 
 - Engraving and cutting from drawings and photos, finger-joint boxes, ready-made ideas, outline
   framing.
+- Photos inside K9 crystal and a direct connection to galvo lasers, without EZCAD.
 
 In total the *What do you want to make?* page gathers 34 guided tools.
 
@@ -77,11 +124,13 @@ I prefer to say it clearly, because this is a beta.
 | Snapmaker U1 | Full prints |
 | Bambu Lab A1 mini | Full prints |
 | Makera Z1 Pro | Connection and controls tested; a full job not yet |
-| Laser | **Never tested on a real laser** |
+| Makera Carvera and Carvera Air | **Never tested on a real machine**: commands checked against the official firmware and a simulator |
+| G-code lasers (Mecpow X5 Pro, Z1 module) | **Never tested on a real laser** |
+| Galvo lasers and crystal | **No real laser job yet**, only the board simulator |
 
-Besides the machines there are more than 1400 automatic tests that check the G-code for CNC, laser
-and 3D printing. The laser is the weak spot, though: **I don't own one yet**, so the laser G-code is
-only checked by the tests. If you have a Mecpow X5 Pro or the Z1 laser module and want to try it,
+Besides the machines there are more than 1500 automatic tests that check the G-code for CNC, laser
+and 3D printing. The laser is the weak spot, though: **no laser job has been run on a real machine
+yet**, so the laser is only checked by the tests and the simulators. If you have a Mecpow X5 Pro or the Z1 laser module and want to try it,
 take it slowly: low power and outline framing first. Then tell me how it went.
 
 The Z1 Pro is the one from the [unboxing](../../cnc/makera-z1-pro-unboxing/): the first full job
@@ -89,8 +138,8 @@ with OrcaForge is the next step.
 
 ## How to install it
 
-1. Download **OrcaForge_0.1.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+1. Download **OrcaForge_0.2.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

@@ -1,9 +1,10 @@
 ---
 title: "OrcaForge beta: stampa 3D, CNC e laser in un solo programma gratis"
-description: "La prima beta di OrcaForge, il programma gratuito per chi inizia: stampa 3D, CNC e laser guidati passo passo. Cosa fa, cosa è provato e come installarlo."
+description: "OrcaForge, il programma gratuito per chi inizia: stampa 3D, CNC e laser guidati passo passo. Le novità della 0.2.0-beta, cosa è provato e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
+updatedDate: 2026-12-07
 cover: ../../assets/orcaforge-beta-rilascio.jpg
 coverAlt: "Copertina: OrcaForge beta, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -16,12 +17,53 @@ tags:
 draft: false
 ---
 
-**Oggi esce la prima beta pubblica di OrcaForge**, il programma che sto scrivendo da mesi per chi ha
-una stampante 3D, una piccola CNC o un laser e vuole *fare delle cose*, non imparare cinque programmi
-diversi. È gratuito, lo resterà per sempre, e il codice è aperto a tutti.
+**OrcaForge** è il programma che sto scrivendo da mesi per chi ha una stampante 3D, una piccola CNC
+o un laser e vuole *fare delle cose*, non imparare cinque programmi diversi. È gratuito, lo resterà
+per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3 dicembre.
 
-[**Scarica OrcaForge 0.1.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+> **Aggiornamento del 7 dicembre: è uscita la 0.2.0-beta.** Arrivano il piatto con più oggetti
+> per la stampa 3D, i mattoncini a incastro, le Makera Carvera e Carvera Air e le foto dentro il
+> cristallo con i laser galvo. Le novità sono [qui sotto](#novità-della-020-beta).
+
+[**Scarica OrcaForge 0.2.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/orcaforge)
+
+## Novità della 0.2.0-beta
+
+Uscita il 6 dicembre 2026. Se hai già la 0.1.0, installa la nuova versione sopra la vecchia.
+
+**Stampa 3D**
+
+- **Piatto con più oggetti.** Metti insieme oggetti diversi in una sola stampa: per esempio quattro
+  mattoncini diversi, una targa e uno stencil, oppure i tuoi file STL, 3MF e OBJ. OrcaForge li
+  dispone da solo in base al piatto della tua stampante. Quello che non ci sta va su un secondo
+  piatto, mai fuori o perso. Nelle idee c'è il pulsante *Aggiungi al piatto con più oggetti*.
+- **Mattoncini a incastro**, compatibili con quelli più diffusi: mattoncini, piastrine e piastre
+  lisce da 1×1 a 8×16, con l'incastro regolabile da stretto a molto morbido.
+- **Catalogo di 179 pezzi a incastro** con il loro numero (3001, 3039, 1751…): tegole, pendenze,
+  ali, curve, basi e pezzi tondi. Per crearli serve [OpenSCAD](https://openscad.org), gratuito.
+- **Timelapse più comodi.** Nella pagina di invio si vede solo il video della stampa in corso, e
+  nell'archivio i video partono solo quando li clicchi.
+
+**CNC**
+
+- **Makera Carvera e Carvera Air**, anche con il modulo laser: collegamento, assi, luce, aspiratore
+  o ventola, aria compressa, cambio utensile, sonda e file. Ho controllato ogni comando sul firmware
+  ufficiale di Makera.
+
+**Laser**
+
+- **Foto dentro il cristallo K9.** La foto diventa migliaia di puntini dentro il blocco, piatta o in
+  rilievo 3D con la profondità stimata dall'intelligenza artificiale. C'è l'anteprima di fronte e di
+  fianco, e il programma calcola la messa a fuoco nel vetro.
+- **Collegamento diretto ai laser galvo** con scheda JCZ/EZCAD2 (come il ComMarker B4 e i laser UV
+  e verdi) via USB, **senza aprire EZCAD**. Una guida spiega come cambiare il driver e come tornare
+  indietro, e c'è la prova del contorno con la luce rossa.
+- **Che laser hai?** Tre lezioni nuove nell'Accademia su colori e nanometri (diodo blu, fibra e
+  MOPA, CO2, UV, verde) e su quali materiali vanno bene con ogni laser.
+
+Il changelog completo è nella
+[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta).
 
 ## Perché l'ho fatto
 
@@ -40,7 +82,8 @@ macchina. Chi arriva dalla stampa 3D trova la CNC spiegata con le stesse parole,
 - Prepara le stampe con i profili ufficiali della tua stampante: sotto il cofano usa
   [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer).
 - Generatori pronti: targhe e insegne, portachiavi, sottobicchieri, biglietti da visita, QR code in
-  3D, foto in rilievo o a colori.
+  3D, foto in rilievo o a colori, mattoncini a incastro e un catalogo di 179 pezzi.
+- Un piatto con più oggetti diversi, disposti da soli in base alla stampante.
 - **Pupazzetto da foto**: dalla foto di una persona un pupazzetto a colori con la testa grande, con
   capelli, barba, occhiali e vestiti scelti da un kit.
 - Stampe multicolore, calibrazioni guidate (temperatura, flusso, retrazione) e, sulle stampanti
@@ -53,10 +96,12 @@ macchina. Chi arriva dalla stampa 3D trova la CNC spiegata con le stesse parole,
   incastro, puzzle.
 - Sulla Makera Z1 Pro: controllo manuale, luce, soffio d'aria sul pezzo, ionizzatore e fotocamera.
   Prima di lavorare puoi fare la **prova in aria**, con la fresa alzata e il mandrino spento.
+- Anche le Makera Carvera e Carvera Air.
 
 **Laser**
 
 - Incisione e taglio da disegni e foto, scatole a incastro, idee pronte, prova del contorno.
+- Foto dentro il cristallo K9 e collegamento diretto ai laser galvo, senza EZCAD.
 
 In tutto la pagina *Cosa vuoi fare?* raccoglie 34 strumenti guidati.
 
@@ -76,11 +121,13 @@ Preferisco dirlo chiaramente, perché è una beta.
 | Snapmaker U1 | Stampe complete |
 | Bambu Lab A1 mini | Stampe complete |
 | Makera Z1 Pro | Collegamento e comandi provati; una lavorazione completa non ancora |
-| Laser | **Mai provato su un laser vero** |
+| Makera Carvera e Carvera Air | **Mai provate su una macchina vera**: comandi controllati sul firmware ufficiale e su un simulatore |
+| Laser a G-code (Mecpow X5 Pro, modulo della Z1) | **Mai provato su un laser vero** |
+| Laser galvo e cristallo | **Nessun lavoro laser vero**, solo il simulatore della scheda |
 
-Oltre alle macchine ci sono più di 1400 test automatici, che controllano il G-code di CNC, laser e
-stampa 3D. Il laser però è il punto debole: **non ne possiedo ancora uno**, quindi il G-code laser è
-controllato solo dai test. Se hai un Mecpow X5 Pro o il modulo laser della Z1 e vuoi provarlo, parti
+Oltre alle macchine ci sono più di 1500 test automatici, che controllano il G-code di CNC, laser e
+stampa 3D. Il laser però è il punto debole: **nessun lavoro laser è ancora stato fatto su una
+macchina vera**, quindi il laser è controllato solo dai test e dai simulatori. Se hai un Mecpow X5 Pro o il modulo laser della Z1 e vuoi provarlo, parti
 con calma: potenza bassa e prova del contorno prima di tutto. Poi raccontami com'è andata.
 
 La Z1 Pro è quella dell'[unboxing](../../cnc/makera-z1-pro-unboxing/): la prima lavorazione completa
@@ -88,8 +135,8 @@ con OrcaForge sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **OrcaForge_0.1.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta)
+1. Scarica **OrcaForge_0.2.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
