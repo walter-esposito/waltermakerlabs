@@ -190,4 +190,62 @@ const { Content } = await render(articolo);
       )
     }
   </article>
+
+  {/* Immagine grande per le gallerie dell'articolo (.galleria): si apre
+      con un click, frecce e scorrimento per le altre, Esc o click per uscire. */}
+  <dialog class="galleria-zoom" aria-label={lingua === 'en' ? 'Image' : 'Immagine'}>
+    <img alt="" />
+    <div class="galleria-zoom__barra">
+      <button type="button" data-azione="prec" aria-label={lingua === 'en' ? 'Previous' : 'Precedente'}>←</button>
+      <span data-contatore></span>
+      <button type="button" data-azione="succ" aria-label={lingua === 'en' ? 'Next' : 'Successiva'}>→</button>
+      <button type="button" data-azione="chiudi">{lingua === 'en' ? 'Close' : 'Chiudi'}</button>
+    </div>
+  </dialog>
+  <script>
+    const dlg = document.querySelector<HTMLDialogElement>('dialog.galleria-zoom');
+    if (dlg) {
+      const grande = dlg.querySelector('img')!;
+      const contatore = dlg.querySelector('[data-contatore]')!;
+      let foto: HTMLImageElement[] = [];
+      let i = 0;
+      const mostra = (n: number) => {
+        i = (n + foto.length) % foto.length;
+        grande.src = foto[i].currentSrc || foto[i].src;
+        grande.alt = foto[i].alt;
+        contatore.textContent = `${i + 1} / ${foto.length}`;
+      };
+      document.querySelectorAll<HTMLElement>('.articolo .galleria').forEach((g) => {
+        const lista = Array.from(g.querySelectorAll('img'));
+        lista.forEach((img, n) =>
+          img.addEventListener('click', () => {
+            foto = lista;
+            mostra(n);
+            dlg.showModal();
+          }),
+        );
+      });
+      dlg.addEventListener('click', (e) => {
+        const azione = (e.target as HTMLElement).closest('button')?.dataset.azione;
+        if (azione === 'prec') mostra(i - 1);
+        else if (azione === 'succ') mostra(i + 1);
+        else dlg.close();
+      });
+      dlg.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') mostra(i - 1);
+        if (e.key === 'ArrowRight') mostra(i + 1);
+      });
+      let x0: number | null = null;
+      dlg.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
+      dlg.addEventListener('touchend', (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0;
+        x0 = null;
+        if (Math.abs(dx) > 40) {
+          e.preventDefault();
+          mostra(dx < 0 ? i + 1 : i - 1);
+        }
+      });
+    }
+  </script>
 </BaseLayout>

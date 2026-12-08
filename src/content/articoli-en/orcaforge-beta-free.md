@@ -29,6 +29,7 @@ will stay free forever, and the code is open to everyone. The first public beta 
 
 [**Download OrcaForge 0.3.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/orcaforge)
+&middot; [See OrcaForge in nine pictures](#orcaforge-in-nine-pictures)
 
 **Updates**
 
@@ -76,6 +77,35 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
 - Photos inside K9 crystal and a direct connection to galvo lasers, without EZCAD.
 
 In total the *What do you want to make?* page gathers 34 guided tools.
+
+## OrcaForge in nine pictures
+
+What you can make with a 3D printer, a laser and a CNC, how the step-by-step guides work, and the
+quizzes in the Academy and the materials guide. The screenshots and previews come from the real
+program; the pictures are in Italian, and the program itself is also available in English. Click a
+picture to see it full size.
+
+<div class="galleria">
+
+![Cover: OrcaForge 0.3.0-beta, 3D printing, CNC and laser in one program, free forever](../../assets/orcaforge-galleria/01.png)
+
+![3D printing: ready-made ideas with no design skills, such as name keychains, a lamp from a photo, a neon sign, vases, cookie cutters, a screw-top jar, a plate, a pet tag and colour photos](../../assets/orcaforge-galleria/02.png)
+
+![Laser: engraved photo, wooden keychain, bookmark, coasters, finger-joint box, door sign, stencils, hand drawing and material test](../../assets/orcaforge-galleria/03.png)
+
+![CNC: V-bit sign, chopping board, photo puzzle, tray, finger-joint box, keychain, tool pegboard, circuit board and photo relief](../../assets/orcaforge-galleria/04.png)
+
+![Guided step by step: the laser keychain screen with its preview; 34 guided tools for 3 machines](../../assets/orcaforge-galleria/05.png)
+
+![New in 0.3.0: split into pieces, pins, screws or dovetails, more colours than toolheads, several objects on one sheet](../../assets/orcaforge-galleria/06.png)
+
+![Academy: 36 lessons in 4 tracks and 88 explained quiz questions, with a quiz screenshot](../../assets/orcaforge-galleria/07.png)
+
+![Materials guide: 27 materials, suitable or to avoid for CNC, laser and 3D printing, and the 8-question test](../../assets/orcaforge-galleria/08.png)
+
+![Free forever: I only ask you to subscribe to the Walter Maker Labs YouTube channel](../../assets/orcaforge-galleria/09.png)
+
+</div>
 
 ## The AI runs on your PC
 

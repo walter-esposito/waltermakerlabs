@@ -208,3 +208,58 @@ p, li { text-wrap: pretty; }
   font-size: 0.92rem;
   color: var(--testo-tenue);
 }
+
+/* Galleria dentro un articolo: <div class="galleria"> con le immagini in
+   markdown, una per paragrafo. Click = immagine grande (ArticleLayout). */
+.galleria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem 0 2rem;
+}
+.galleria p { display: contents; }
+.galleria img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--raggio);
+  border: 1px solid var(--bordo);
+  cursor: zoom-in;
+}
+.galleria-zoom {
+  max-width: 100vw;
+  max-height: 100vh;
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  border: 0;
+  background: rgba(0, 0, 0, 0.92);
+}
+.galleria-zoom::backdrop { background: rgba(0, 0, 0, 0.92); }
+.galleria-zoom img {
+  display: block;
+  max-width: 96vw;
+  max-height: 86vh;
+  width: auto;
+  height: auto;
+  margin: 3vh auto 0;
+  border-radius: var(--raggio);
+  cursor: zoom-out;
+}
+.galleria-zoom__barra {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5vh;
+  color: #ece9e1;
+}
+.galleria-zoom__barra button {
+  font: inherit;
+  font-size: 1.1rem;
+  color: #ece9e1;
+  background: transparent;
+  border: 1px solid #5c594f;
+  border-radius: var(--raggio);
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+}

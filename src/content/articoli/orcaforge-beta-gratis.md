@@ -27,6 +27,7 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 
 [**Scarica OrcaForge 0.3.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/orcaforge)
+&middot; [Guarda OrcaForge in nove immagini](#orcaforge-in-nove-immagini)
 
 **Aggiornamenti**
 
@@ -73,6 +74,34 @@ macchina. Chi arriva dalla stampa 3D trova la CNC spiegata con le stesse parole,
 - Foto dentro il cristallo K9 e collegamento diretto ai laser galvo, senza EZCAD.
 
 In tutto la pagina *Cosa vuoi fare?* raccoglie 34 strumenti guidati.
+
+## OrcaForge in nove immagini
+
+Cosa puoi fare con la stampante 3D, il laser e la CNC, come funzionano le guide passo passo e i
+quiz dell'Accademia e della guida ai materiali. Le schermate e le anteprime vengono dal programma
+vero. Clicca su un'immagine per vederla grande.
+
+<div class="galleria">
+
+![Copertina: OrcaForge 0.3.0-beta, stampa 3D, CNC e laser in un solo programma, gratis per sempre](../../assets/orcaforge-galleria/01.png)
+
+![Stampa 3D: idee pronte senza saper disegnare, come portachiavi col nome, lampada dalla foto, insegna neon, vasi, formine, barattolo a vite, targa, medaglietta e foto a colori](../../assets/orcaforge-galleria/02.png)
+
+![Laser: foto incisa, portachiavi in legno, segnalibro, sottobicchieri, scatola a incastro, targhetta, stencil, disegno a mano e prova del materiale](../../assets/orcaforge-galleria/03.png)
+
+![CNC: insegna con la fresa a V, tagliere, puzzle dalla foto, vassoio, scatola a incastro, portachiavi, pannello porta-attrezzi, basetta elettronica e rilievo da foto](../../assets/orcaforge-galleria/04.png)
+
+![Guidato passo passo: la schermata del portachiavi laser con l'anteprima; 34 strumenti guidati per 3 macchine](../../assets/orcaforge-galleria/05.png)
+
+![Novità della 0.3.0: dividi in pezzi, perni, viti o coda di rondine, più colori che testine, più oggetti sullo stesso foglio](../../assets/orcaforge-galleria/06.png)
+
+![Accademia: 36 lezioni in 4 percorsi e 88 domande di quiz spiegate, con la schermata di un quiz](../../assets/orcaforge-galleria/07.png)
+
+![Guida ai materiali: 27 materiali, adatti o da evitare per CNC, laser e stampa 3D, e il test da 8 domande](../../assets/orcaforge-galleria/08.png)
+
+![Gratis per sempre: ti chiedo solo di iscriverti al canale YouTube Walter Maker Labs](../../assets/orcaforge-galleria/09.png)
+
+</div>
 
 ## L'intelligenza artificiale gira sul tuo PC
 
