@@ -1,10 +1,10 @@
 ---
 title: "OrcaForge beta: 3D printing, CNC and laser in one free program"
-description: "OrcaForge, the free program for beginners: 3D printing, CNC and laser guided step by step. What is new in 0.2.0-beta, what is tested and how to install it."
+description: "OrcaForge, the free program for beginners: 3D printing, CNC and laser guided step by step. What is new in 0.3.0-beta, what is tested and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 cover: ../../assets/orcaforge-beta-rilascio.jpg
 coverAlt: "Cover: OrcaForge beta, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: orcaforge-beta-gratis
@@ -23,12 +23,48 @@ small CNC or a laser and want to *make things*, not learn five different program
 will stay free forever, and the code is open to everyone. The first public beta came out on
 3 December.
 
-> **Update, 7 December: 0.2.0-beta is out.** It brings the multi-object plate for 3D printing,
-> interlocking bricks, the Makera Carvera and Carvera Air, and photos inside crystal with galvo
-> lasers. The changes are [below](#whats-new-in-020-beta).
+> **Update, 8 December: 0.3.0-beta is out.** It fixes an important bug on the Bambu Lab A1 mini
+> (if you prepared files for the A1 mini, prepare them again) and brings resizing with splitting into
+> pieces, MakerWorld 3MF projects, and the laser sheet and CNC panel with several objects. The
+> changes are [below](#whats-new-in-030-beta).
 
-[**Download OrcaForge 0.2.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
+[**Download OrcaForge 0.3.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/orcaforge)
+
+## What's new in 0.3.0-beta
+
+Released on 8 December 2026. If you already have an earlier version, install the new one over it.
+
+**Important fix for the Bambu Lab A1 mini.** In 0.1.0 and 0.2.0, files for the A1 mini came out
+with the generic start and end G-code instead of Bambu's official one: the purge line went off the
+bed (Y200 on a 180 mm bed), the calibrations and nozzle wipe were missing, and the "painted" colours
+of 3MF projects were lost. **If you prepared files for the A1 mini with those versions, prepare them
+again before printing.** The Snapmaker U1 and Anycubic Kobra X were not affected.
+
+**3D printing**
+
+- **Change the size of the part**, as a percentage or by the longest side in millimetres. If it
+  gets bigger than the bed, OrcaForge **splits it into pieces** that fit (up to 12).
+- **Choose how to join the pieces**: pins and glue, M3 screws with heat-set threaded inserts (they
+  can be taken apart) or dovetails, where the pieces lock together by sliding them down from above.
+  A guide tells you what to buy, which glue suits your material and in which order to assemble.
+- **MakerWorld 3MF projects** can be resized keeping colours and settings, and projects that used
+  to stop with an error now prepare too: saved with a newer Bambu Studio, with out-of-range
+  settings, or meant to be printed with supports.
+- **More colours than toolheads**: instead of an error you can merge two colours or use a filament
+  change with a pause.
+- **A more compact plate page** and **timelapses as MP4 videos** that open with a double click.
+
+**Laser and CNC**
+
+- **Laser sheet and CNC panel with several objects**: several ideas, photos or drawings on the same
+  sheet or board, arranged automatically. Not yet tested on a real machine.
+
+The sizes of pins, inserts and dovetails have not been tested on a real print yet: before a big job,
+print a small object split in two and try the fit.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta) (in Italian).
 
 ## What's new in 0.2.0-beta
 
@@ -138,8 +174,8 @@ with OrcaForge is the next step.
 
 ## How to install it
 
-1. Download **OrcaForge_0.2.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
+1. Download **OrcaForge_0.3.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

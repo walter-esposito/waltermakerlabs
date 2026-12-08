@@ -1,10 +1,10 @@
 ---
 title: "OrcaForge beta: stampa 3D, CNC e laser in un solo programma gratis"
-description: "OrcaForge, il programma gratuito per chi inizia: stampa 3D, CNC e laser guidati passo passo. Le novità della 0.2.0-beta, cosa è provato e come installarlo."
+description: "OrcaForge, il programma gratuito per chi inizia: stampa 3D, CNC e laser guidati passo passo. Le novità della 0.3.0-beta, cosa è provato e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 cover: ../../assets/orcaforge-beta-rilascio.jpg
 coverAlt: "Copertina: OrcaForge beta, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -21,12 +21,49 @@ draft: false
 o un laser e vuole *fare delle cose*, non imparare cinque programmi diversi. È gratuito, lo resterà
 per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3 dicembre.
 
-> **Aggiornamento del 7 dicembre: è uscita la 0.2.0-beta.** Arrivano il piatto con più oggetti
-> per la stampa 3D, i mattoncini a incastro, le Makera Carvera e Carvera Air e le foto dentro il
-> cristallo con i laser galvo. Le novità sono [qui sotto](#novità-della-020-beta).
+> **Aggiornamento dell'8 dicembre: è uscita la 0.3.0-beta.** Corregge un errore importante sulla
+> Bambu Lab A1 mini (se hai preparato file per l'A1 mini, preparali di nuovo) e porta il cambio di
+> dimensione con la divisione in pezzi, i progetti 3MF di MakerWorld, il foglio laser e il pannello
+> CNC con più oggetti. Le novità sono [qui sotto](#novità-della-030-beta).
 
-[**Scarica OrcaForge 0.2.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
+[**Scarica OrcaForge 0.3.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/orcaforge)
+
+## Novità della 0.3.0-beta
+
+Uscita l'8 dicembre 2026. Se hai già una versione precedente, installa la nuova sopra la vecchia.
+
+**Correzione importante per la Bambu Lab A1 mini.** Con la 0.1.0 e la 0.2.0 i file per l'A1 mini
+uscivano con l'inizio e la fine stampa generici invece di quelli ufficiali Bambu: la linea di
+spurgo arrivava fuori dal piatto (Y200 su un piatto da 180), mancavano calibrazioni e pulizia
+dell'ugello, e i colori «dipinti» dei progetti 3MF sparivano. **Se hai preparato file per l'A1 mini
+con quelle versioni, preparali di nuovo prima di stamparli.** Snapmaker U1 e Anycubic Kobra X non
+erano toccate.
+
+**Stampa 3D**
+
+- **Cambia la dimensione del pezzo**, in percentuale o con il lato più lungo in millimetri. Se
+  diventa più grande del piatto, OrcaForge lo **divide in pezzi** che ci stanno (fino a 12).
+- **Scegli come unire i pezzi**: perni e colla, viti M3 con inserti filettati a caldo (si possono
+  smontare) oppure coda di rondine, dove i pezzi si incastrano facendoli scendere dall'alto. Una
+  guida dice cosa comprare, quale colla usare per il tuo materiale e in che ordine montare.
+- **Progetti 3MF di MakerWorld**: si ridimensionano mantenendo colori e impostazioni, e ora si
+  preparano anche quelli che prima si fermavano con un errore: salvati con un Bambu Studio più
+  recente, con impostazioni fuori dai limiti o da stampare con i supporti.
+- **Più colori che testine**: invece dell'errore puoi unire due colori o fare un cambio filamento
+  con pausa.
+- **Pagina del piatto più compatta** e **timelapse in video MP4**, che si aprono con un doppio clic.
+
+**Laser e CNC**
+
+- **Foglio laser e pannello CNC con più oggetti**: più idee, foto o disegni sullo stesso foglio o
+  sulla stessa tavola, disposti in automatico. Non ancora provati su una macchina vera.
+
+Le misure di perni, inserti e code di rondine non sono ancora state provate su una stampa vera:
+prima di un lavoro grande stampa un oggetto piccolo diviso in due e prova l'incastro.
+
+Il changelog completo è nella
+[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta).
 
 ## Novità della 0.2.0-beta
 
@@ -135,8 +172,8 @@ con OrcaForge sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **OrcaForge_0.2.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta)
+1. Scarica **OrcaForge_0.3.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
