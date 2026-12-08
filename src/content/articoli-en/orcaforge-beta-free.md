@@ -23,86 +23,18 @@ small CNC or a laser and want to *make things*, not learn five different program
 will stay free forever, and the code is open to everyone. The first public beta came out on
 3 December.
 
-> **Update, 8 December: 0.3.0-beta is out.** It fixes an important bug on the Bambu Lab A1 mini
-> (if you prepared files for the A1 mini, prepare them again) and brings resizing with splitting into
-> pieces, MakerWorld 3MF projects, and the laser sheet and CNC panel with several objects. The
-> changes are [below](#whats-new-in-030-beta).
+> **It is free, forever.** No subscriptions, no ads, no paid version. I only ask one thing:
+> **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
+> where I test the machines I really use and show how the program is coming along.
 
 [**Download OrcaForge 0.3.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/orcaforge)
 
-## What's new in 0.3.0-beta
+**Updates**
 
-Released on 8 December 2026. If you already have an earlier version, install the new one over it.
-
-**Important fix for the Bambu Lab A1 mini.** In 0.1.0 and 0.2.0, files for the A1 mini came out
-with the generic start and end G-code instead of Bambu's official one: the purge line went off the
-bed (Y200 on a 180 mm bed), the calibrations and nozzle wipe were missing, and the "painted" colours
-of 3MF projects were lost. **If you prepared files for the A1 mini with those versions, prepare them
-again before printing.** The Snapmaker U1 and Anycubic Kobra X were not affected.
-
-**3D printing**
-
-- **Change the size of the part**, as a percentage or by the longest side in millimetres. If it
-  gets bigger than the bed, OrcaForge **splits it into pieces** that fit (up to 12).
-- **Choose how to join the pieces**: pins and glue, M3 screws with heat-set threaded inserts (they
-  can be taken apart) or dovetails, where the pieces lock together by sliding them down from above.
-  A guide tells you what to buy, which glue suits your material and in which order to assemble.
-- **MakerWorld 3MF projects** can be resized keeping colours and settings, and projects that used
-  to stop with an error now prepare too: saved with a newer Bambu Studio, with out-of-range
-  settings, or meant to be printed with supports.
-- **More colours than toolheads**: instead of an error you can merge two colours or use a filament
-  change with a pause.
-- **A more compact plate page** and **timelapses as MP4 videos** that open with a double click.
-
-**Laser and CNC**
-
-- **Laser sheet and CNC panel with several objects**: several ideas, photos or drawings on the same
-  sheet or board, arranged automatically. Not yet tested on a real machine.
-
-The sizes of pins, inserts and dovetails have not been tested on a real print yet: before a big job,
-print a small object split in two and try the fit.
-
-The full changelog is on the
-[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta) (in Italian).
-
-## What's new in 0.2.0-beta
-
-Released on 6 December 2026. If you already have 0.1.0, install the new version over the old one.
-
-**3D printing**
-
-- **Multi-object plate.** Put different objects together in a single print: for example four
-  different bricks, a sign and a stencil, or your own STL, 3MF and OBJ files. OrcaForge arranges
-  them by itself for your printer's bed. Whatever does not fit goes on a second plate, never off the
-  bed or lost. The ideas have an *Add to the multi-object plate* button.
-- **Interlocking bricks**, compatible with the most common ones: bricks, plates and tiles from 1×1
-  to 8×16, with an adjustable fit from tight to very loose.
-- **A catalogue of 179 interlocking parts** with their part number (3001, 3039, 1751…): tiles,
-  slopes, wings, curves, baseplates and round parts. Making them needs
-  [OpenSCAD](https://openscad.org), which is free.
-- **Easier timelapses.** The send page shows only the video of the current print, and in the
-  archive videos play only when you click them.
-
-**CNC**
-
-- **Makera Carvera and Carvera Air**, including the laser module: connection, axes, light, vacuum
-  or fan, compressed air, tool change, probe and files. I checked every command against Makera's
-  official firmware.
-
-**Laser**
-
-- **Photos inside K9 crystal.** The photo becomes thousands of dots inside the block, flat or as a
-  3D relief with the depth estimated by AI. There is a front and side preview, and the program
-  works out the focus inside the glass.
-- **Direct connection to galvo lasers** with a JCZ/EZCAD2 board (such as the ComMarker B4 and UV
-  and green lasers) over USB, **without opening EZCAD**. A guide explains how to switch the driver
-  and how to go back, and the outline can be traced with the red light.
-- **Which laser do you have?** Three new Academy lessons on colours and nanometres (blue diode,
-  fibre and MOPA, CO2, UV, green) and on which materials work with each laser.
-
-The full changelog is on the
-[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta) (in Italian).
+- [8 December 2026: version 0.3.0-beta](#version-030-beta)
+- [6 December 2026: version 0.2.0-beta](#version-020-beta)
+- [3 December 2026: version 0.1.0-beta](#version-010-beta)
 
 ## Why I made it
 
@@ -151,6 +83,90 @@ Some features use AI models: cutting the subject out of a photo, estimating its 
 getting a 3D object from a photo. **They run on your computer**, they are downloaded only if you use
 them and your photos never leave your home. No subscriptions, no cloud.
 
+## Updates
+
+What changed in each version, newest first.
+
+### Version 0.3.0-beta
+
+Released on **8 December 2026**. If you already have an earlier version, install the new one over it.
+
+**Important fix for the Bambu Lab A1 mini.** In 0.1.0 and 0.2.0, files for the A1 mini came out
+with the generic start and end G-code instead of Bambu's official one: the purge line went off the
+bed (Y200 on a 180 mm bed), the calibrations and nozzle wipe were missing, and the "painted" colours
+of 3MF projects were lost. **If you prepared files for the A1 mini with those versions, prepare them
+again before printing.** The Snapmaker U1 and Anycubic Kobra X were not affected.
+
+**3D printing**
+
+- **Change the size of the part**, as a percentage or by the longest side in millimetres. If it
+  gets bigger than the bed, OrcaForge **splits it into pieces** that fit (up to 12).
+- **Choose how to join the pieces**: pins and glue, M3 screws with heat-set threaded inserts (they
+  can be taken apart) or dovetails, where the pieces lock together by sliding them down from above.
+  A guide tells you what to buy, which glue suits your material and in which order to assemble.
+- **MakerWorld 3MF projects** can be resized keeping colours and settings, and projects that used
+  to stop with an error now prepare too: saved with a newer Bambu Studio, with out-of-range
+  settings, or meant to be printed with supports.
+- **More colours than toolheads**: instead of an error you can merge two colours or use a filament
+  change with a pause.
+- **A more compact plate page** and **timelapses as MP4 videos** that open with a double click.
+
+**Laser and CNC**
+
+- **Laser sheet and CNC panel with several objects**: several ideas, photos or drawings on the same
+  sheet or board, arranged automatically. Not yet tested on a real machine.
+
+The sizes of pins, inserts and dovetails have not been tested on a real print yet: before a big job,
+print a small object split in two and try the fit.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta) (in Italian).
+
+### Version 0.2.0-beta
+
+Released on **6 December 2026**. If you already have 0.1.0, install the new version over the old one.
+
+**3D printing**
+
+- **Multi-object plate.** Put different objects together in a single print: for example four
+  different bricks, a sign and a stencil, or your own STL, 3MF and OBJ files. OrcaForge arranges
+  them by itself for your printer's bed. Whatever does not fit goes on a second plate, never off the
+  bed or lost. The ideas have an *Add to the multi-object plate* button.
+- **Interlocking bricks**, compatible with the most common ones: bricks, plates and tiles from 1×1
+  to 8×16, with an adjustable fit from tight to very loose.
+- **A catalogue of 179 interlocking parts** with their part number (3001, 3039, 1751…): tiles,
+  slopes, wings, curves, baseplates and round parts. Making them needs
+  [OpenSCAD](https://openscad.org), which is free.
+- **Easier timelapses.** The send page shows only the video of the current print, and in the
+  archive videos play only when you click them.
+
+**CNC**
+
+- **Makera Carvera and Carvera Air**, including the laser module: connection, axes, light, vacuum
+  or fan, compressed air, tool change, probe and files. I checked every command against Makera's
+  official firmware.
+
+**Laser**
+
+- **Photos inside K9 crystal.** The photo becomes thousands of dots inside the block, flat or as a
+  3D relief with the depth estimated by AI. There is a front and side preview, and the program
+  works out the focus inside the glass.
+- **Direct connection to galvo lasers** with a JCZ/EZCAD2 board (such as the ComMarker B4 and UV
+  and green lasers) over USB, **without opening EZCAD**. A guide explains how to switch the driver
+  and how to go back, and the outline can be traced with the red light.
+- **Which laser do you have?** Three new Academy lessons on colours and nanometres (blue diode,
+  fibre and MOPA, CO2, UV, green) and on which materials work with each laser.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta) (in Italian).
+
+### Version 0.1.0-beta
+
+Released on **3 December 2026**: the first public beta, with the features described above except
+what came with the later versions. It is still on the
+[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta), but it is
+better to install the latest version.
+
 ## What I really tested, and what I did not
 
 I prefer to say it clearly, because this is a beta.
@@ -187,7 +203,7 @@ with OrcaForge is the next step.
 For now there is only the Windows version. **macOS and Linux will come as soon as the beta is
 over.**
 
-## Free, forever
+## Free software
 
 OrcaForge is free software under the AGPL-3.0 licence: you can read its code, change it and
 redistribute it. The program has no ads and no affiliate links. It builds on many open projects,

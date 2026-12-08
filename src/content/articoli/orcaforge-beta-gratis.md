@@ -21,86 +21,18 @@ draft: false
 o un laser e vuole *fare delle cose*, non imparare cinque programmi diversi. È gratuito, lo resterà
 per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3 dicembre.
 
-> **Aggiornamento dell'8 dicembre: è uscita la 0.3.0-beta.** Corregge un errore importante sulla
-> Bambu Lab A1 mini (se hai preparato file per l'A1 mini, preparali di nuovo) e porta il cambio di
-> dimensione con la divisione in pezzi, i progetti 3MF di MakerWorld, il foglio laser e il pannello
-> CNC con più oggetti. Le novità sono [qui sotto](#novità-della-030-beta).
+> **È gratis, per sempre.** Niente abbonamenti, niente pubblicità, niente versione a pagamento.
+> Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
+> dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
 [**Scarica OrcaForge 0.3.0-beta per Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/orcaforge)
 
-## Novità della 0.3.0-beta
+**Aggiornamenti**
 
-Uscita l'8 dicembre 2026. Se hai già una versione precedente, installa la nuova sopra la vecchia.
-
-**Correzione importante per la Bambu Lab A1 mini.** Con la 0.1.0 e la 0.2.0 i file per l'A1 mini
-uscivano con l'inizio e la fine stampa generici invece di quelli ufficiali Bambu: la linea di
-spurgo arrivava fuori dal piatto (Y200 su un piatto da 180), mancavano calibrazioni e pulizia
-dell'ugello, e i colori «dipinti» dei progetti 3MF sparivano. **Se hai preparato file per l'A1 mini
-con quelle versioni, preparali di nuovo prima di stamparli.** Snapmaker U1 e Anycubic Kobra X non
-erano toccate.
-
-**Stampa 3D**
-
-- **Cambia la dimensione del pezzo**, in percentuale o con il lato più lungo in millimetri. Se
-  diventa più grande del piatto, OrcaForge lo **divide in pezzi** che ci stanno (fino a 12).
-- **Scegli come unire i pezzi**: perni e colla, viti M3 con inserti filettati a caldo (si possono
-  smontare) oppure coda di rondine, dove i pezzi si incastrano facendoli scendere dall'alto. Una
-  guida dice cosa comprare, quale colla usare per il tuo materiale e in che ordine montare.
-- **Progetti 3MF di MakerWorld**: si ridimensionano mantenendo colori e impostazioni, e ora si
-  preparano anche quelli che prima si fermavano con un errore: salvati con un Bambu Studio più
-  recente, con impostazioni fuori dai limiti o da stampare con i supporti.
-- **Più colori che testine**: invece dell'errore puoi unire due colori o fare un cambio filamento
-  con pausa.
-- **Pagina del piatto più compatta** e **timelapse in video MP4**, che si aprono con un doppio clic.
-
-**Laser e CNC**
-
-- **Foglio laser e pannello CNC con più oggetti**: più idee, foto o disegni sullo stesso foglio o
-  sulla stessa tavola, disposti in automatico. Non ancora provati su una macchina vera.
-
-Le misure di perni, inserti e code di rondine non sono ancora state provate su una stampa vera:
-prima di un lavoro grande stampa un oggetto piccolo diviso in due e prova l'incastro.
-
-Il changelog completo è nella
-[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta).
-
-## Novità della 0.2.0-beta
-
-Uscita il 6 dicembre 2026. Se hai già la 0.1.0, installa la nuova versione sopra la vecchia.
-
-**Stampa 3D**
-
-- **Piatto con più oggetti.** Metti insieme oggetti diversi in una sola stampa: per esempio quattro
-  mattoncini diversi, una targa e uno stencil, oppure i tuoi file STL, 3MF e OBJ. OrcaForge li
-  dispone da solo in base al piatto della tua stampante. Quello che non ci sta va su un secondo
-  piatto, mai fuori o perso. Nelle idee c'è il pulsante *Aggiungi al piatto con più oggetti*.
-- **Mattoncini a incastro**, compatibili con quelli più diffusi: mattoncini, piastrine e piastre
-  lisce da 1×1 a 8×16, con l'incastro regolabile da stretto a molto morbido.
-- **Catalogo di 179 pezzi a incastro** con il loro numero (3001, 3039, 1751…): tegole, pendenze,
-  ali, curve, basi e pezzi tondi. Per crearli serve [OpenSCAD](https://openscad.org), gratuito.
-- **Timelapse più comodi.** Nella pagina di invio si vede solo il video della stampa in corso, e
-  nell'archivio i video partono solo quando li clicchi.
-
-**CNC**
-
-- **Makera Carvera e Carvera Air**, anche con il modulo laser: collegamento, assi, luce, aspiratore
-  o ventola, aria compressa, cambio utensile, sonda e file. Ho controllato ogni comando sul firmware
-  ufficiale di Makera.
-
-**Laser**
-
-- **Foto dentro il cristallo K9.** La foto diventa migliaia di puntini dentro il blocco, piatta o in
-  rilievo 3D con la profondità stimata dall'intelligenza artificiale. C'è l'anteprima di fronte e di
-  fianco, e il programma calcola la messa a fuoco nel vetro.
-- **Collegamento diretto ai laser galvo** con scheda JCZ/EZCAD2 (come il ComMarker B4 e i laser UV
-  e verdi) via USB, **senza aprire EZCAD**. Una guida spiega come cambiare il driver e come tornare
-  indietro, e c'è la prova del contorno con la luce rossa.
-- **Che laser hai?** Tre lezioni nuove nell'Accademia su colori e nanometri (diodo blu, fibra e
-  MOPA, CO2, UV, verde) e su quali materiali vanno bene con ogni laser.
-
-Il changelog completo è nella
-[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta).
+- [8 dicembre 2026: versione 0.3.0-beta](#versione-030-beta)
+- [6 dicembre 2026: versione 0.2.0-beta](#versione-020-beta)
+- [3 dicembre 2026: versione 0.1.0-beta](#versione-010-beta)
 
 ## Perché l'ho fatto
 
@@ -149,6 +81,90 @@ stimarne la profondità per un rilievo, ricavare un oggetto 3D da una foto. **Gi
 computer**, si scaricano solo se li usi e le tue foto non escono di casa. Niente abbonamenti, niente
 cloud.
 
+## Aggiornamenti
+
+Le novità di ogni versione, dalla più recente.
+
+### Versione 0.3.0-beta
+
+Uscita l'**8 dicembre 2026**. Se hai già una versione precedente, installa la nuova sopra la vecchia.
+
+**Correzione importante per la Bambu Lab A1 mini.** Con la 0.1.0 e la 0.2.0 i file per l'A1 mini
+uscivano con l'inizio e la fine stampa generici invece di quelli ufficiali Bambu: la linea di
+spurgo arrivava fuori dal piatto (Y200 su un piatto da 180), mancavano calibrazioni e pulizia
+dell'ugello, e i colori «dipinti» dei progetti 3MF sparivano. **Se hai preparato file per l'A1 mini
+con quelle versioni, preparali di nuovo prima di stamparli.** Snapmaker U1 e Anycubic Kobra X non
+erano toccate.
+
+**Stampa 3D**
+
+- **Cambia la dimensione del pezzo**, in percentuale o con il lato più lungo in millimetri. Se
+  diventa più grande del piatto, OrcaForge lo **divide in pezzi** che ci stanno (fino a 12).
+- **Scegli come unire i pezzi**: perni e colla, viti M3 con inserti filettati a caldo (si possono
+  smontare) oppure coda di rondine, dove i pezzi si incastrano facendoli scendere dall'alto. Una
+  guida dice cosa comprare, quale colla usare per il tuo materiale e in che ordine montare.
+- **Progetti 3MF di MakerWorld**: si ridimensionano mantenendo colori e impostazioni, e ora si
+  preparano anche quelli che prima si fermavano con un errore: salvati con un Bambu Studio più
+  recente, con impostazioni fuori dai limiti o da stampare con i supporti.
+- **Più colori che testine**: invece dell'errore puoi unire due colori o fare un cambio filamento
+  con pausa.
+- **Pagina del piatto più compatta** e **timelapse in video MP4**, che si aprono con un doppio clic.
+
+**Laser e CNC**
+
+- **Foglio laser e pannello CNC con più oggetti**: più idee, foto o disegni sullo stesso foglio o
+  sulla stessa tavola, disposti in automatico. Non ancora provati su una macchina vera.
+
+Le misure di perni, inserti e code di rondine non sono ancora state provate su una stampa vera:
+prima di un lavoro grande stampa un oggetto piccolo diviso in due e prova l'incastro.
+
+Il changelog completo è nella
+[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta).
+
+### Versione 0.2.0-beta
+
+Uscita il **6 dicembre 2026**. Se hai già la 0.1.0, installa la nuova versione sopra la vecchia.
+
+**Stampa 3D**
+
+- **Piatto con più oggetti.** Metti insieme oggetti diversi in una sola stampa: per esempio quattro
+  mattoncini diversi, una targa e uno stencil, oppure i tuoi file STL, 3MF e OBJ. OrcaForge li
+  dispone da solo in base al piatto della tua stampante. Quello che non ci sta va su un secondo
+  piatto, mai fuori o perso. Nelle idee c'è il pulsante *Aggiungi al piatto con più oggetti*.
+- **Mattoncini a incastro**, compatibili con quelli più diffusi: mattoncini, piastrine e piastre
+  lisce da 1×1 a 8×16, con l'incastro regolabile da stretto a molto morbido.
+- **Catalogo di 179 pezzi a incastro** con il loro numero (3001, 3039, 1751…): tegole, pendenze,
+  ali, curve, basi e pezzi tondi. Per crearli serve [OpenSCAD](https://openscad.org), gratuito.
+- **Timelapse più comodi.** Nella pagina di invio si vede solo il video della stampa in corso, e
+  nell'archivio i video partono solo quando li clicchi.
+
+**CNC**
+
+- **Makera Carvera e Carvera Air**, anche con il modulo laser: collegamento, assi, luce, aspiratore
+  o ventola, aria compressa, cambio utensile, sonda e file. Ho controllato ogni comando sul firmware
+  ufficiale di Makera.
+
+**Laser**
+
+- **Foto dentro il cristallo K9.** La foto diventa migliaia di puntini dentro il blocco, piatta o in
+  rilievo 3D con la profondità stimata dall'intelligenza artificiale. C'è l'anteprima di fronte e di
+  fianco, e il programma calcola la messa a fuoco nel vetro.
+- **Collegamento diretto ai laser galvo** con scheda JCZ/EZCAD2 (come il ComMarker B4 e i laser UV
+  e verdi) via USB, **senza aprire EZCAD**. Una guida spiega come cambiare il driver e come tornare
+  indietro, e c'è la prova del contorno con la luce rossa.
+- **Che laser hai?** Tre lezioni nuove nell'Accademia su colori e nanometri (diodo blu, fibra e
+  MOPA, CO2, UV, verde) e su quali materiali vanno bene con ogni laser.
+
+Il changelog completo è nella
+[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta).
+
+### Versione 0.1.0-beta
+
+Uscita il **3 dicembre 2026**: la prima beta pubblica, con le funzioni descritte qui sopra tranne le
+novità arrivate con le versioni successive. È disponibile nella
+[pagina del rilascio](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta), ma
+conviene installare l'ultima versione.
+
 ## Cosa ho provato davvero, e cosa no
 
 Preferisco dirlo chiaramente, perché è una beta.
@@ -184,7 +200,7 @@ con OrcaForge sarà il prossimo passo.
 
 Per ora c'è solo la versione per Windows. **macOS e Linux arriveranno appena si esce dalla beta.**
 
-## Gratis, per sempre
+## Software libero
 
 OrcaForge è software libero con licenza AGPL-3.0: puoi leggerne il codice, modificarlo e
 ridistribuirlo. Nel programma non ci sono pubblicità né link di affiliazione. Si appoggia a molti
