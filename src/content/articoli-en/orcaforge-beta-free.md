@@ -1,14 +1,15 @@
 ---
-title: "OrcaForge beta: 3D printing, CNC and laser in one free program"
-description: "OrcaForge, the free program for beginners: 3D printing, CNC and laser guided step by step. What is new in 0.3.0-beta, what is tested and how to install it."
+title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
+description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.4.0-beta and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-08
+updatedDate: 2026-12-09
 cover: ../../assets/orcaforge-beta-rilascio.jpg
-coverAlt: "Cover: OrcaForge beta, free forever, 3D printing, CNC and laser, with the orange logo"
+coverAlt: "Cover: OrcaForge (now FabCompass) beta, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: orcaforge-beta-gratis
 tags:
+  - "fabcompass"
   - "orcaforge"
   - "software"
   - "open source"
@@ -18,21 +19,26 @@ tags:
 draft: false
 ---
 
-**OrcaForge** is the program I have been writing for months for people who own a 3D printer, a
+**FabCompass** is the program I have been writing for months for people who own a 3D printer, a
 small CNC or a laser and want to *make things*, not learn five different programs. It is free, it
 will stay free forever, and the code is open to everyone. The first public beta came out on
 3 December.
+
+> **New name.** Up to 0.3.0-beta the program was called **OrcaForge**: from 0.4.0-beta it is called
+> **FabCompass**. It is the same project, and your settings, calibrations and saved jobs stay where
+> they are.
 
 > **It is free, forever.** No subscriptions, no ads, no paid version. I only ask one thing:
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download OrcaForge 0.3.0-beta for Windows**](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
-&middot; [Source code on GitHub](https://github.com/walter-esposito/orcaforge)
-&middot; [See OrcaForge in nine pictures](#orcaforge-in-nine-pictures)
+[**Download FabCompass 0.4.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
+&middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
+&middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [9 December 2026: version 0.4.0-beta, new name FabCompass](#version-040-beta)
 - [8 December 2026: version 0.3.0-beta](#version-030-beta)
 - [6 December 2026: version 0.2.0-beta](#version-020-beta)
 - [3 December 2026: version 0.1.0-beta](#version-010-beta)
@@ -43,7 +49,7 @@ Beginners in 3D printing face a slicer full of settings. Moving to CNC, you find
 world, with other words. Getting a laser means learning a third program. Every machine has its own
 software, its own way to connect and its own terms.
 
-OrcaForge starts from the opposite question: **what do you want to make?** A keychain, a sign, a
+FabCompass starts from the opposite question: **what do you want to make?** A keychain, a sign, a
 spare part, an engraving. Answer a few questions and the program prepares the file and sends it to
 the machine. If you come from 3D printing, CNC is explained with the same words, and vice versa.
 
@@ -55,6 +61,10 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
   [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer).
 - Ready-made generators: signs and plates, keychains, coasters, business cards, 3D QR codes, photos
   in relief or in colour, interlocking bricks and a catalogue of 179 parts.
+- **Bricks from a photo**: the photo becomes a set of building plates, with layer-by-layer
+  instructions and the pieces to print.
+- **One colour per piece**: a multicolour model split into interlocking pieces, one per colour, to
+  print without filament changes.
 - A plate with several different objects, arranged by itself for your printer.
 - **Figurine from a photo**: from a photo of a person, a big-headed colour figurine, with hair,
   beard, glasses and clothes chosen from a kit.
@@ -76,9 +86,9 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
   framing.
 - Photos inside K9 crystal and a direct connection to galvo lasers, without EZCAD.
 
-In total the *What do you want to make?* page gathers 34 guided tools.
+In total the *What do you want to make?* page gathers 38 guided tools.
 
-## OrcaForge in nine pictures
+## FabCompass in nine pictures
 
 What you can make with a 3D printer, a laser and a CNC, how the step-by-step guides work, and the
 quizzes in the Academy and the materials guide. The screenshots and previews come from the real
@@ -117,6 +127,51 @@ them and your photos never leave your home. No subscriptions, no cloud.
 
 What changed in each version, newest first.
 
+### Version 0.4.0-beta
+
+Released on **9 December 2026**. **The program has a new name: OrcaForge is now FabCompass.**
+
+**How to update.** Install FabCompass: Windows sees it as a new program, so OrcaForge stays
+installed next to it. Settings, calibrations and saved jobs are shared and you will find them in
+FabCompass. Then you can uninstall OrcaForge from *Settings › Apps*, but **leave «Delete the
+application data» unticked**: FabCompass now uses that data.
+
+**3D printing**
+
+- **Bricks from a photo.** Pick a photo and FabCompass turns it into a set of building plates
+  compatible with the most common bricks: a flat mosaic or a relief, where the parts in the
+  foreground rise by a few layers. You get the parts list per colour, layer-by-layer instructions
+  (the map can also be printed on paper) and the plates to print, one colour at a time. Seams are
+  staggered like in a wall, so the picture holds together on its own.
+- **One colour per piece.** A multicolour model becomes one piece per colour, with sockets and
+  tenons to assemble them: each piece prints with a single filament, without colour changes or
+  purge, even on a single-colour printer. It works with 3MF projects with one part per colour,
+  several STL files and also models **painted with the brush** of Bambu Studio and OrcaSlicer: paint
+  on a flat face becomes a press-fit inlay, flush with the surface; a painted bottom or a band all
+  around becomes a layer to stack. Spots on curved surfaces are left to touch up by hand, and the
+  program tells you.
+- **Joint test**: a test plate with pins, dovetails and an M3 screw. Answer whether the joints are
+  tight, right or loose and FabCompass corrects the clearance for your printer, colour pieces
+  included.
+- **Kit cards to assemble**: a flat model (Christmas tree, plane, car, dinosaur) that comes out
+  attached to a frame, snaps off and fits together without glue.
+- **Stop the print from the send panel**: pause, resume and stop now.
+- **Mixed colour**: the toolhead colours are read from the chosen printer.
+
+**Fixes**
+
+- If you change colour, material, quality or supports **after** preparing the print, the print is
+  now redone: before, the old one could start. The same goes for laser (power, material), CNC (bit,
+  depth, origin) and the G-code generator.
+- On Bambu Lab printers the initial heating showed as «print stopped» and the Cancel button was off.
+
+**What is tested.** I printed the joint test on the A1 mini: the pins came out a little loose, and by
+answering «loose» the program tightened the clearance for that printer: do the test on yours too. The pieces from *One colour per piece* and *Bricks from a
+photo* have not been printed yet: before a big set, print a single plate and test the fit.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta).
+
 ### Version 0.3.0-beta
 
 Released on **8 December 2026**. If you already have an earlier version, install the new one over it.
@@ -130,7 +185,7 @@ again before printing.** The Snapmaker U1 and Anycubic Kobra X were not affected
 **3D printing**
 
 - **Change the size of the part**, as a percentage or by the longest side in millimetres. If it
-  gets bigger than the bed, OrcaForge **splits it into pieces** that fit (up to 12).
+  gets bigger than the bed, FabCompass **splits it into pieces** that fit (up to 12).
 - **Choose how to join the pieces**: pins and glue, M3 screws with heat-set threaded inserts (they
   can be taken apart) or dovetails, where the pieces lock together by sliding them down from above.
   A guide tells you what to buy, which glue suits your material and in which order to assemble.
@@ -150,7 +205,7 @@ The sizes of pins, inserts and dovetails have not been tested on a real print ye
 print a small object split in two and try the fit.
 
 The full changelog is on the
-[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta) (in Italian).
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.3.0-beta) (in Italian).
 
 ### Version 0.2.0-beta
 
@@ -159,7 +214,7 @@ Released on **6 December 2026**. If you already have 0.1.0, install the new vers
 **3D printing**
 
 - **Multi-object plate.** Put different objects together in a single print: for example four
-  different bricks, a sign and a stencil, or your own STL, 3MF and OBJ files. OrcaForge arranges
+  different bricks, a sign and a stencil, or your own STL, 3MF and OBJ files. FabCompass arranges
   them by itself for your printer's bed. Whatever does not fit goes on a second plate, never off the
   bed or lost. The ideas have an *Add to the multi-object plate* button.
 - **Interlocking bricks**, compatible with the most common ones: bricks, plates and tiles from 1×1
@@ -188,13 +243,13 @@ Released on **6 December 2026**. If you already have 0.1.0, install the new vers
   fibre and MOPA, CO2, UV, green) and on which materials work with each laser.
 
 The full changelog is on the
-[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.2.0-beta) (in Italian).
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.2.0-beta) (in Italian).
 
 ### Version 0.1.0-beta
 
 Released on **3 December 2026**: the first public beta, with the features described above except
 what came with the later versions. It is still on the
-[release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.1.0-beta), but it is
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.1.0-beta), but it is
 better to install the latest version.
 
 ## What I really tested, and what I did not
@@ -216,12 +271,12 @@ yet**, so the laser is only checked by the tests and the simulators. If you have
 take it slowly: low power and outline framing first. Then tell me how it went.
 
 The Z1 Pro is the one from the [unboxing](../../cnc/makera-z1-pro-unboxing/): the first full job
-with OrcaForge is the next step.
+with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **OrcaForge_0.3.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/orcaforge/releases/tag/v0.3.0-beta)
+1. Download **FabCompass_0.4.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -235,15 +290,15 @@ over.**
 
 ## Free software
 
-OrcaForge is free software under the AGPL-3.0 licence: you can read its code, change it and
+FabCompass is free software under the AGPL-3.0 licence: you can read its code, change it and
 redistribute it. The program has no ads and no affiliate links. It builds on many open projects,
 from OrcaSlicer to Klipper, and the full list with licences is in the
-[README on GitHub](https://github.com/walter-esposito/orcaforge#progetti-di-terze-parti).
+[README on GitHub](https://github.com/walter-esposito/fabcompass#progetti-di-terze-parti).
 
 ## If you find a problem
 
 It is a beta: something will not work. Report it in the
-[GitHub Issues](https://github.com/walter-esposito/orcaforge/issues), ideally with a photo or the
+[GitHub Issues](https://github.com/walter-esposito/fabcompass/issues), ideally with a photo or the
 file you used. I especially need tests on machines I don't have.
 
 ## How to support the project
@@ -253,4 +308,4 @@ channel**, where I test the machines I really use, and star the project on GitHu
 
 If you want to contribute actively and help the project move faster,
 [**become a channel member**](https://www.youtube.com/@waltermakerlabs/join). Membership is optional
-and gives nothing extra in the program: OrcaForge stays the same and free for everyone.
+and gives nothing extra in the program: FabCompass stays the same and free for everyone.
