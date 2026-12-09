@@ -17,6 +17,12 @@ export default defineConfig({
   site: 'https://waltermakerlabs.it',
   base: BASE,
   trailingSlash: 'always',
+  // OrcaForge si chiama FabCompass dalla 0.4.0-beta (2026-12-09): i vecchi
+  // indirizzi dell'articolo rimandano a quelli nuovi.
+  redirects: {
+    '/stampa-3d/orcaforge-beta-gratis/': '/stampa-3d/fabcompass-beta-gratis/',
+    '/en/3d-printing/orcaforge-beta-free/': '/en/3d-printing/fabcompass-beta-free/',
+  },
   integrations: [
     sitemap({
       // /laser/ non ha ancora articoli: pagina vuota, non va proposta a Google.

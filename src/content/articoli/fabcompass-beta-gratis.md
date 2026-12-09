@@ -5,8 +5,8 @@ categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
 updatedDate: 2026-12-09
-cover: ../../assets/orcaforge-beta-rilascio.jpg
-coverAlt: "Copertina: OrcaForge (oggi FabCompass) beta, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
+cover: ../../assets/fabcompass-beta-rilascio.jpg
+coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
   - "fabcompass"
   - "orcaforge"
