@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.4.0-beta and how to install it."
+description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.5.0-beta and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-10
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.4.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
+[**Download FabCompass 0.5.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [10 December 2026: version 0.5.0-beta, supports fixed and layered light picture](#version-050-beta)
 - [9 December 2026: version 0.4.0-beta, new name FabCompass](#version-040-beta)
 - [8 December 2026: version 0.3.0-beta](#version-030-beta)
 - [6 December 2026: version 0.2.0-beta](#version-020-beta)
@@ -126,6 +127,57 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.5.0-beta
+
+Released on **10 December 2026**. It installs over the previous version, and your settings,
+calibrations and saved jobs stay where they are.
+
+**Important fix: supports.** Up to 0.4.0, choosing "Supports: yes" produced no supports at all:
+the slicer was told "only where you painted them by hand". Supports are now really generated. If
+you printed with supports turned on in FabCompass, those prints did not have any.
+
+**3D printing**
+
+- **Support test** (in Calibrate): five small shelves, each with a different gap between support
+  and part. Pick the one that comes off with your fingers and leaves a smooth underside. The value
+  is saved for that printer and that filament.
+- **Support in another filament**: on printers with more than one filament, the layers touching the
+  part can be printed in a material that does not stick (for example PETG under PLA). The support
+  comes off by itself.
+- **Layered light picture**: a picture split by tone into 2–5 sheets, one behind the other, slotted
+  into a base with a USB LED strip. You can print the sheets and the base, or print only the base
+  and laser-cut the sheets from acrylic.
+- **Your own kit cards**: from a picture, a drawing, a text (also with the AI) or your own 3D model.
+  You can get a cross-shaped figure, a profile with legs, or a sliced model that slots together on
+  a grid.
+- **One colour per part, all colours on the same plate**: on multi-colour printers you print one
+  object at a time, with a single filament change per colour. On tool-changer printers you can
+  also print layer by layer.
+- **Bricks from a photo** look more like the photo: up to 12 colours, the background no longer
+  spoils faces, and logos and thin lines come out better. The new **"Sharp"** mode uses smooth
+  tiles with the figure printed in colour.
+
+**Laser**
+
+- **Layered light picture**: engraved clear acrylic sheets that light up from the edge (you need a
+  CO2 or UV laser), and a layered plywood base.
+- If the chosen laser cannot work a material, you can still **download the SVG** and use it on
+  another laser.
+
+**Fixes.** On the A1 mini and in Bambu Handy the job thumbnail now shows the real part. In kit
+cards the tabs no longer land on the slots.
+
+**Academy.** Four new lessons with quizzes: supports, the order of calibrations, kit cards and the
+layered picture. 42 lessons and 112 questions in total.
+
+**What is tested.** I checked supports, the layered picture, colours on the same plate and your own
+kit cards by preparing the prints with the slicer for the A1 mini and the U1, but **I have not
+printed them yet**. Before a big job, print a small test. I have still not tried the laser on a real
+machine. All 1628 automatic tests pass.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta).
 
 ### Version 0.4.0-beta
 
@@ -265,7 +317,7 @@ I prefer to say it clearly, because this is a beta.
 | G-code lasers (Mecpow X5 Pro, Z1 module) | **Never tested on a real laser** |
 | Galvo lasers and crystal | **No real laser job yet**, only the board simulator |
 
-Besides the machines there are more than 1500 automatic tests that check the G-code for CNC, laser
+Besides the machines there are more than 1600 automatic tests that check the G-code for CNC, laser
 and 3D printing. The laser is the weak spot, though: **no laser job has been run on a real machine
 yet**, so the laser is only checked by the tests and the simulators. If you have a Mecpow X5 Pro or the Z1 laser module and want to try it,
 take it slowly: low power and outline framing first. Then tell me how it went.
@@ -275,8 +327,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.4.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
+1. Download **FabCompass_0.5.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

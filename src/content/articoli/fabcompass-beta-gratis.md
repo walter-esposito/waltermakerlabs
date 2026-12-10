@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), il programma gratuito per stampa 3D, CNC e laser guidati passo passo: novità della 0.4.0-beta e come installarlo."
+description: "FabCompass (prima OrcaForge), il programma gratuito per stampa 3D, CNC e laser guidati passo passo: novità della 0.5.0-beta e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-10
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.4.0-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
+[**Scarica FabCompass 0.5.0-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [10 dicembre 2026: versione 0.5.0-beta, supporti corretti e quadro a strati](#versione-050-beta)
 - [9 dicembre 2026: versione 0.4.0-beta, nuovo nome FabCompass](#versione-040-beta)
 - [8 dicembre 2026: versione 0.3.0-beta](#versione-030-beta)
 - [6 dicembre 2026: versione 0.2.0-beta](#versione-020-beta)
@@ -123,6 +124,58 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.5.0-beta
+
+Uscita il **10 dicembre 2026**. Si installa sopra la versione di prima: impostazioni, calibrazioni e
+lavori salvati restano dove sono.
+
+**Correzione importante: i supporti.** Fino alla 0.4.0, scegliendo «Supporti: sì» non veniva
+generato nessun supporto: allo slicer arrivava il tipo «solo dove li hai dipinti a mano». Ora i
+supporti escono davvero. Se hai stampato con i supporti accesi da FabCompass, quelle stampe non li
+avevano.
+
+**Stampa 3D**
+
+- **Prova dei supporti** (in Calibra): cinque mensoline, ognuna con una distanza diversa fra
+  supporto e pezzo. Scegli quella che si stacca con le dita e lascia il sotto liscio: il valore si
+  salva per quella stampante e quel filamento.
+- **Supporto in un altro filamento**: sulle stampanti con più filamenti gli strati che toccano il
+  pezzo si possono fare in un materiale che non si attacca (per esempio PETG sotto il PLA). Il
+  supporto si stacca da solo.
+- **Quadro a strati con la luce**: un'immagine divisa per toni in 2–5 lastre, una dietro l'altra,
+  infilate in una base con una striscia LED USB. Puoi stampare lastre e base, oppure stampare solo
+  la base e fare le lastre di plexiglass al laser.
+- **Kit card fatte da te**: da un'immagine, un disegno, un testo (anche con l'IA) o da un tuo modello
+  3D. Puoi avere una sagoma a croce, un profilo con le zampe o un modello a fette che si incastrano
+  a griglia.
+- **Un colore per pezzo, tutti i colori sullo stesso piatto**: sulle stampanti multicolore stampi un
+  oggetto alla volta, con un solo cambio di filamento per colore. Sulle stampanti a cambio testina
+  si può stampare anche strato per strato.
+- **Mattoncini da una foto** più fedeli: fino a 12 colori, lo sfondo non rovina più il viso, e loghi
+  e linee sottili vengono meglio. C'è la nuova modalità **«Nitido»**, con piastrelle lisce e la
+  figura stampata a colori.
+
+**Laser**
+
+- **Quadro a strati**: lastre di plexiglass trasparente incise, che si illuminano dal bordo (serve
+  un laser CO2 o UV), e la base in compensato a strati.
+- Se il laser scelto non lavora un materiale, puoi comunque **scaricare l'SVG** e usarlo con un
+  altro laser.
+
+**Correzioni.** Sull'A1 mini e in Bambu Handy la miniatura del lavoro ora mostra il pezzo vero. Nelle
+kit card gli attacchi alla cornice non cadono più sulle fessure.
+
+**Accademia.** Quattro lezioni nuove con quiz: supporti, ordine delle calibrazioni, kit card e quadro
+a strati. In tutto 42 lezioni e 112 domande.
+
+**Cosa è provato.** Supporti, quadro a strati, colori sullo stesso piatto e kit card fatte da te li
+ho controllati preparando le stampe con lo slicer per l'A1 mini e la U1, ma **non li ho ancora
+stampati**. Prima di un lavoro grande, stampa una prova piccola. Il laser non l'ho ancora provato su
+una macchina vera. I 1628 test automatici passano tutti.
+
+Il changelog completo è nella
+[pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta).
 
 ### Versione 0.4.0-beta
 
@@ -265,7 +318,7 @@ Preferisco dirlo chiaramente, perché è una beta.
 | Laser a G-code (Mecpow X5 Pro, modulo della Z1) | **Mai provato su un laser vero** |
 | Laser galvo e cristallo | **Nessun lavoro laser vero**, solo il simulatore della scheda |
 
-Oltre alle macchine ci sono più di 1500 test automatici, che controllano il G-code di CNC, laser e
+Oltre alle macchine ci sono più di 1600 test automatici, che controllano il G-code di CNC, laser e
 stampa 3D. Il laser però è il punto debole: **nessun lavoro laser è ancora stato fatto su una
 macchina vera**, quindi il laser è controllato solo dai test e dai simulatori. Se hai un Mecpow X5 Pro o il modulo laser della Z1 e vuoi provarlo, parti
 con calma: potenza bassa e prova del contorno prima di tutto. Poi raccontami com'è andata.
@@ -275,8 +328,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.4.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.4.0-beta)
+1. Scarica **FabCompass_0.5.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
