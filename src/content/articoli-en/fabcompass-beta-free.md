@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.5.0-beta and how to install it."
+description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.6.0-beta and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,13 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.5.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
+[**Download FabCompass 0.6.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
-- [11 December 2026: coming in the next version (wristwatch dial, new ideas)](#coming-in-the-next-version)
+- [11 December 2026: version 0.6.0-beta, colours on metal, xTool lasers and new ideas](#version-060-beta)
 - [10 December 2026: version 0.5.0-beta, supports fixed and layered light picture](#version-050-beta)
 - [9 December 2026: version 0.4.0-beta, new name FabCompass](#version-040-beta)
 - [8 December 2026: version 0.3.0-beta](#version-030-beta)
@@ -129,11 +129,10 @@ them and your photos never leave your home. No subscriptions, no cloud.
 
 What changed in each version, newest first.
 
-### Coming in the next version
+### Version 0.6.0-beta
 
-Updated on **11 December 2026**. These new features are already in the
-[code on GitHub](https://github.com/walter-esposito/fabcompass) and will reach the installer with the
-next beta.
+Released on **11 December 2026**. It installs over the previous version, and your settings,
+calibrations and saved jobs stay where they are.
 
 **New things to make**
 
@@ -180,10 +179,14 @@ next beta.
 **Kit cards**: each piece has its own colour, instead of the blended colour.
 
 **Academy**: ten new lessons with quizzes on the new ideas, including colours on metal and laser
-focus.
+focus. 52 lessons and 140 questions in all.
 
 **What is tested.** I have not printed, engraved or milled any of this yet. The hole and date window
-sizes of the wristwatch dial are estimates: make a test piece first.
+sizes of the wristwatch dial are estimates: make a test piece first. I have still not tried the laser
+on a real machine. All 1725 automatic tests pass.
+
+The full changelog is on the
+[release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta).
 
 ### Version 0.5.0-beta
 
@@ -372,9 +375,10 @@ I prefer to say it clearly, because this is a beta.
 | Makera Z1 Pro | Connection and controls tested; a full job not yet |
 | Makera Carvera and Carvera Air | **Never tested on a real machine**: commands checked against the official firmware and a simulator |
 | G-code lasers (Mecpow X5 Pro, Z1 module) | **Never tested on a real laser** |
-| Galvo lasers and crystal | **No real laser job yet**, only the board simulator |
+| Galvo lasers and crystal, colours on metal with the B4 | **No real laser job yet**, only the board simulator |
+| xTool and common lasers (Ortur, Atomstack, Sculpfun, Creality, Longer…) | **Never tested**: sizes from the makers' sites, xTool Wi‑Fi only on a simulated machine |
 
-Besides the machines there are more than 1600 automatic tests that check the G-code for CNC, laser
+Besides the machines there are more than 1700 automatic tests that check the G-code for CNC, laser
 and 3D printing. The laser is the weak spot, though: **no laser job has been run on a real machine
 yet**, so the laser is only checked by the tests and the simulators. If you have a Mecpow X5 Pro or the Z1 laser module and want to try it,
 take it slowly: low power and outline framing first. Then tell me how it went.
@@ -384,8 +388,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.5.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.5.0-beta)
+1. Download **FabCompass_0.6.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
