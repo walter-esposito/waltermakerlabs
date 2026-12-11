@@ -150,11 +150,20 @@ next beta.
 - **Christmas ornaments upside down**: the name, or your drawing, prints on the bed, flush and
   smooth in the other colour, as the QR codes already do. On the heart and the snowflake the ribbon
   loop is now attached to the shape.
+- **Christmas ornament for the CNC too**, in wood, with the name or a drawing carved with the V-bit.
+- **Mixed colours and gradients for every colour** of the print ideas: on printers with several
+  toolheads (like the Snapmaker U1) each colour can be solid, a mix of two filaments (a new colour
+  comes out) or a gradient from bottom to top. It is not offered with an AMS: it would change
+  filament at every layer, with a lot of waste.
+- **Colours on metal with the MOPA laser**: colour pictures and logos on stainless steel or
+  titanium. You start from a test grid, because the colours change with the machine and the steel;
+  the good squares become your palette. For now FabCompass prepares the files for LightBurn and
+  EZCAD: direct sending to the B4 will come once I have tested it with the laser on.
 - The print ideas have a new group, **«Decor & lights»**.
 
 **Kit cards**: each piece has its own colour, instead of the blended colour.
 
-**Academy**: eight new lessons with quizzes on the new ideas.
+**Academy**: nine new lessons with quizzes on the new ideas, including colours on metal.
 
 **What is tested.** I have not printed, engraved or milled any of this yet. The hole and date window
 sizes of the wristwatch dial are estimates: make a test piece first.

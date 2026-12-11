@@ -148,11 +148,20 @@ prossima beta.
 - **Decorazioni di Natale a testa in giù**: il nome, o un tuo disegno, si stampa sul piatto, a
   filo e liscio nell'altro colore, come già si fa con i QR code. Nel cuore e nel fiocco di neve
   l'occhiello per il nastrino ora è attaccato alla forma.
+- **Decorazione di Natale anche con la CNC**, in legno, con il nome o un disegno inciso con la fresa a V.
+- **Colori misti e sfumature per ogni colore** delle idee da stampare: sulle stampanti a più testine
+  (come la Snapmaker U1) ogni colore può essere pieno, un misto di due filamenti (ne esce un colore
+  nuovo) o una sfumatura dal basso verso l'alto. Con l'AMS non si propone: a ogni strato cambierebbe
+  filamento, con tanto scarto.
+- **Colori sul metallo con il laser MOPA**: immagini e loghi a colori sull'acciaio inox o sul
+  titanio. Si parte da una griglia di prova, perché i colori cambiano con la macchina e con
+  l'acciaio; i quadretti riusciti diventano la tua tavolozza. Per ora FabCompass prepara i file per
+  LightBurn ed EZCAD: l'invio diretto al B4 arriverà quando l'avrò provato col laser acceso.
 - Le idee da stampare hanno un gruppo nuovo, **«Arredo e luci»**.
 
 **Kit card**: ogni pezzo ha il suo colore, al posto del colore sfumato.
 
-**Accademia**: otto lezioni nuove con quiz sulle idee nuove.
+**Accademia**: nove lezioni nuove con quiz sulle idee nuove, compresa quella sui colori sul metallo.
 
 **Cosa è provato.** Niente di questo l'ho ancora stampato, inciso o fresato. Misure del foro e della
 data del quadrante da polso sono stime: prima fai una prova.
