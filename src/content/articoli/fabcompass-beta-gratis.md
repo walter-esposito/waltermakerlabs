@@ -153,15 +153,22 @@ prossima beta.
   (come la Snapmaker U1) ogni colore può essere pieno, un misto di due filamenti (ne esce un colore
   nuovo) o una sfumatura dal basso verso l'alto. Con l'AMS non si propone: a ogni strato cambierebbe
   filamento, con tanto scarto.
-- **Colori sul metallo con il laser MOPA**: immagini e loghi a colori sull'acciaio inox o sul
+- **Colori sul metallo con il laser**: immagini e loghi a colori sull'acciaio inox o sul
   titanio. Si parte da una griglia di prova, perché i colori cambiano con la macchina e con
-  l'acciaio; i quadretti riusciti diventano la tua tavolozza. Per ora FabCompass prepara i file per
-  LightBurn ed EZCAD: l'invio diretto al B4 arriverà quando l'avrò provato col laser acceso.
+  l'acciaio; i quadretti riusciti diventano la tua tavolozza. Funziona con i laser MOPA e anche
+  con i laser a diodo potenti, da 20 W in su (colori per ricottura, più lenti e meno numerosi).
+  Le macchine che cambiano modulo, come il Mecpow X5 Pro, chiedono quale testa è montata e
+  tengono i colori di ogni testa. Col B4 c'è l'invio diretto via USB: prima la luce rossa
+  disegna un quadrato di 50 mm da misurare, per controllare che la lente sia quella giusta. Ci
+  sono anche i file per LightBurn ed EZCAD.
+- **Guida al fuoco del laser**: i passi per i laser a diodo e per i galvo, più una prova «a
+  rampa» incisa su un ritaglio inclinato che dice di quanto alzare o abbassare la testa.
 - Le idee da stampare hanno un gruppo nuovo, **«Arredo e luci»**.
 
 **Kit card**: ogni pezzo ha il suo colore, al posto del colore sfumato.
 
-**Accademia**: nove lezioni nuove con quiz sulle idee nuove, compresa quella sui colori sul metallo.
+**Accademia**: dieci lezioni nuove con quiz sulle idee nuove, comprese quelle sui colori sul metallo
+e sul fuoco del laser.
 
 **Cosa è provato.** Niente di questo l'ho ancora stampato, inciso o fresato. Misure del foro e della
 data del quadrante da polso sono stime: prima fai una prova.

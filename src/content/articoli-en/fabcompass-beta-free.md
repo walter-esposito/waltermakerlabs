@@ -155,15 +155,21 @@ next beta.
   toolheads (like the Snapmaker U1) each colour can be solid, a mix of two filaments (a new colour
   comes out) or a gradient from bottom to top. It is not offered with an AMS: it would change
   filament at every layer, with a lot of waste.
-- **Colours on metal with the MOPA laser**: colour pictures and logos on stainless steel or
+- **Colours on metal with the laser**: colour pictures and logos on stainless steel or
   titanium. You start from a test grid, because the colours change with the machine and the steel;
-  the good squares become your palette. For now FabCompass prepares the files for LightBurn and
-  EZCAD: direct sending to the B4 will come once I have tested it with the laser on.
+  the good squares become your palette. It works with MOPA lasers and also with powerful diode
+  lasers, 20 W and up (annealing colours, slower and fewer). Machines that swap modules, like the
+  Mecpow X5 Pro, ask which head is fitted and keep the colours for each head. The B4 gets direct
+  sending over USB: first the red light draws a 50 mm square for you to measure, to check the lens
+  is the right one. The files for LightBurn and EZCAD are still there too.
+- **Laser focus guide**: the steps for diode and galvo lasers, plus a «ramp» test engraved on a
+  tilted scrap that tells you how much to raise or lower the head.
 - The print ideas have a new group, **«Decor & lights»**.
 
 **Kit cards**: each piece has its own colour, instead of the blended colour.
 
-**Academy**: nine new lessons with quizzes on the new ideas, including colours on metal.
+**Academy**: ten new lessons with quizzes on the new ideas, including colours on metal and laser
+focus.
 
 **What is tested.** I have not printed, engraved or milled any of this yet. The hole and date window
 sizes of the wristwatch dial are estimates: make a test piece first.
