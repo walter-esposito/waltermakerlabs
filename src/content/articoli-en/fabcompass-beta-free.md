@@ -4,7 +4,7 @@ description: "FabCompass (formerly OrcaForge), the free program for 3D printing,
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -38,6 +38,7 @@ will stay free forever, and the code is open to everyone. The first public beta 
 
 **Updates**
 
+- [11 December 2026: coming in the next version (wristwatch dial, new ideas)](#coming-in-the-next-version)
 - [10 December 2026: version 0.5.0-beta, supports fixed and layered light picture](#version-050-beta)
 - [9 December 2026: version 0.4.0-beta, new name FabCompass](#version-040-beta)
 - [8 December 2026: version 0.3.0-beta](#version-030-beta)
@@ -127,6 +128,36 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Coming in the next version
+
+Updated on **11 December 2026**. These new features are already in the
+[code on GitHub](https://github.com/walter-esposito/fabcompass) and will reach the installer with the
+next beta.
+
+**New things to make**
+
+- **3D printing**: gears that really mesh, wall clock, game die, filament swatches, Christmas
+  ornaments, Gridfinity bins, electronics box, pierced lampshade, articulated animal and a relief
+  map of a place (needs internet).
+- **Laser**: gears, clock, Christmas ornaments, name puzzle, box with a living hinge and a map of
+  your city from OpenStreetMap.
+- **CNC**: gears, clock, inlay (a dark wood shape fitted into a light board) and relief map.
+- **Wristwatch dial**, for 3D printing, laser and CNC: 28.5 mm for the movements most used in watch
+  «mods» (NH35/NH36), with indices, text, a date window and a background of rays, circles, waves,
+  squares, stripes or your own picture. The laser engraves an anodized aluminium dial; the CNC cuts
+  it from aluminium or brass sheet.
+- **Christmas ornaments upside down**: the name, or your drawing, prints on the bed, flush and
+  smooth in the other colour, as the QR codes already do. On the heart and the snowflake the ribbon
+  loop is now attached to the shape.
+- The print ideas have a new group, **«Decor & lights»**.
+
+**Kit cards**: each piece has its own colour, instead of the blended colour.
+
+**Academy**: eight new lessons with quizzes on the new ideas.
+
+**What is tested.** I have not printed, engraved or milled any of this yet. The hole and date window
+sizes of the wristwatch dial are estimates: make a test piece first.
 
 ### Version 0.5.0-beta
 

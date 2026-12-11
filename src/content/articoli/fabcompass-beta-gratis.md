@@ -4,7 +4,7 @@ description: "FabCompass (prima OrcaForge), il programma gratuito per stampa 3D,
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-10
+updatedDate: 2026-12-11
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -36,6 +36,7 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 
 **Aggiornamenti**
 
+- [11 dicembre 2026: in arrivo nella prossima versione (quadrante da polso, idee nuove)](#in-arrivo-nella-prossima-versione)
 - [10 dicembre 2026: versione 0.5.0-beta, supporti corretti e quadro a strati](#versione-050-beta)
 - [9 dicembre 2026: versione 0.4.0-beta, nuovo nome FabCompass](#versione-040-beta)
 - [8 dicembre 2026: versione 0.3.0-beta](#versione-030-beta)
@@ -124,6 +125,37 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### In arrivo nella prossima versione
+
+Aggiornato all'**11 dicembre 2026**. Queste novità sono già nel
+[codice su GitHub](https://github.com/walter-esposito/fabcompass) e arriveranno nell'installatore con la
+prossima beta.
+
+**Idee nuove da fare**
+
+- **Stampa 3D**: ingranaggi che ingranano davvero, orologio da parete, dado da gioco, campionario
+  dei filamenti, decorazioni di Natale, cassettini Gridfinity, scatola per l'elettronica, paralume
+  traforato, animale snodato e mappa in rilievo di un luogo (serve internet).
+- **Laser**: ingranaggi, orologio, decorazioni di Natale, puzzle con il nome, scatola con la
+  cerniera flessibile e la mappa della tua città da OpenStreetMap.
+- **CNC**: ingranaggi, orologio, intarsio (una sagoma di legno scuro incastrata in una tavola
+  chiara) e mappa in rilievo.
+- **Quadrante per orologio da polso**, in stampa 3D, al laser e con la CNC: 28,5 mm per i movimenti
+  più usati nei «mod» (NH35/NH36), con indici, scritte, finestra della data e uno sfondo a raggi,
+  cerchi, onde, quadretti, righe o una tua immagine. Al laser si incide su un quadrante di alluminio
+  anodizzato; con la CNC si ricava da un foglio di alluminio o ottone.
+- **Decorazioni di Natale a testa in giù**: il nome, o un tuo disegno, si stampa sul piatto, a
+  filo e liscio nell'altro colore, come già si fa con i QR code. Nel cuore e nel fiocco di neve
+  l'occhiello per il nastrino ora è attaccato alla forma.
+- Le idee da stampare hanno un gruppo nuovo, **«Arredo e luci»**.
+
+**Kit card**: ogni pezzo ha il suo colore, al posto del colore sfumato.
+
+**Accademia**: otto lezioni nuove con quiz sulle idee nuove.
+
+**Cosa è provato.** Niente di questo l'ho ancora stampato, inciso o fresato. Misure del foro e della
+data del quadrante da polso sono stime: prima fai una prova.
 
 ### Versione 0.5.0-beta
 
