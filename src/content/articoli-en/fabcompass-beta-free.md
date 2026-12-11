@@ -164,6 +164,11 @@ next beta.
   is the right one. The files for LightBurn and EZCAD are still there too.
 - **Laser focus guide**: the steps for diode and galvo lasers, plus a «ramp» test engraved on a
   tilted scrap that tells you how much to raise or lower the head.
+- **xTool lasers**: profiles for the D1, D1 Pro, S1, F1, F1 Ultra and P2, with their heads. The D1
+  and D1 Pro are controlled over Wi‑Fi: framing with the red cross, sending, pause and stop. The
+  others get a file to open in xTool Creative Space or LightBurn for now. I don't own an xTool: the
+  connection is written from the notes of open source projects and tested only on a simulated
+  machine.
 - The print ideas have a new group, **«Decor & lights»**.
 
 **Kit cards**: each piece has its own colour, instead of the blended colour.

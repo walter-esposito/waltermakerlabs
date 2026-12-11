@@ -163,6 +163,10 @@ prossima beta.
   sono anche i file per LightBurn ed EZCAD.
 - **Guida al fuoco del laser**: i passi per i laser a diodo e per i galvo, più una prova «a
   rampa» incisa su un ritaglio inclinato che dice di quanto alzare o abbassare la testa.
+- **Laser xTool**: ci sono i profili di D1, D1 Pro, S1, F1, F1 Ultra e P2, con le loro teste. D1 e
+  D1 Pro si comandano in Wi‑Fi: riquadro con la croce rossa, invio, pausa e stop. Gli altri per ora
+  ricevono il file da aprire in xTool Creative Space o LightBurn. Non ho una xTool: il collegamento
+  è scritto dalle note di progetti open source e provato solo con una macchina simulata.
 - Le idee da stampare hanno un gruppo nuovo, **«Arredo e luci»**.
 
 **Kit card**: ogni pezzo ha il suo colore, al posto del colore sfumato.
