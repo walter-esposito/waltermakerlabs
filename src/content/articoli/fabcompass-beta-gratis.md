@@ -167,6 +167,12 @@ prossima beta.
   D1 Pro si comandano in Wi‑Fi: riquadro con la croce rossa, invio, pausa e stop. Gli altri per ora
   ricevono il file da aprire in xTool Creative Space o LightBurn. Non ho una xTool: il collegamento
   è scritto dalle note di progetti open source e provato solo con una macchina simulata.
+- **I laser più diffusi**: Ortur Laser Master 3 e 2 Pro S2, Atomstack A10 Pro, A20 Pro e S20 Pro,
+  Sculpfun S9, S10 e S30 Pro Max, Creality Falcon e Falcon2, Longer Ray5 e Snapmaker Ray, con le
+  loro teste. Ci sono anche i laser a fibra e MOPA con scheda EZCAD2, che si collegano diretti come
+  il B4. I CO2 con scheda Ruida e il K40 ricevono il file per LightBurn, RDWorks o MeerK40t. Le
+  misure vengono dai siti dei produttori, che spesso non vanno d'accordo fra loro: FabCompass ti dice
+  come controllarle sulla tua macchina.
 - Le idee da stampare hanno un gruppo nuovo, **«Arredo e luci»**.
 
 **Kit card**: ogni pezzo ha il suo colore, al posto del colore sfumato.

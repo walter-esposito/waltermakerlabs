@@ -169,6 +169,12 @@ next beta.
   others get a file to open in xTool Creative Space or LightBurn for now. I don't own an xTool: the
   connection is written from the notes of open source projects and tested only on a simulated
   machine.
+- **The most common lasers**: Ortur Laser Master 3 and 2 Pro S2, Atomstack A10 Pro, A20 Pro and
+  S20 Pro, Sculpfun S9, S10 and S30 Pro Max, Creality Falcon and Falcon2, Longer Ray5 and Snapmaker
+  Ray, with their heads. Fibre and MOPA lasers with an EZCAD2 board are there too, connected directly
+  like the B4. CO2 lasers with a Ruida board and the K40 get the file for LightBurn, RDWorks or
+  MeerK40t. The sizes come from the makers' sites, which often disagree with each other: FabCompass
+  tells you how to check them on your machine.
 - The print ideas have a new group, **«Decor & lights»**.
 
 **Kit cards**: each piece has its own colour, instead of the blended colour.
