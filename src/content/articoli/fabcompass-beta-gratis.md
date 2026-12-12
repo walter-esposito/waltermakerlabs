@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.1-beta, che si aggiorna da sola, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.2-beta, con i controlli di ogni macchina, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-12
+updatedDate: 2026-12-13
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.1-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
+[**Scarica FabCompass 0.7.2-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [13 dicembre 2026: versione 0.7.2-beta, controlli di ogni macchina e prove dei supporti](#versione-072-beta-i-controlli-di-ogni-macchina)
 - [12 dicembre 2026: versione 0.7.1-beta, aggiornamenti automatici e laser via USB](#versione-071-beta-si-aggiorna-da-solo)
 - [11 dicembre 2026: versione 0.6.0-beta, colori sul metallo, laser xTool e idee nuove](#versione-060-beta)
 - [10 dicembre 2026: versione 0.5.0-beta, supporti corretti e quadro a strati](#versione-050-beta)
@@ -126,6 +127,45 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.2-beta: i controlli di ogni macchina
+
+Uscita il **13 dicembre 2026**. Chi ha la 0.7.0 o la 0.7.1 la riceve da solo: all'avvio FabCompass
+chiede «Aggiorna ora» o «Più tardi».
+
+**Controlli prima di usare la macchina**
+
+- Su ogni macchina, in *Profili*, delle icone dicono subito cosa è fatto e cosa manca: ✓ verde
+  fatto, ! giallo da fare, ○ grigio facoltativo, – non serve per quella macchina.
+- **Stampa 3D**: collegamento, poi temperatura, flusso, pressure advance, retrazione e supporti. Le
+  calibrazioni valgono per stampante *e* filamento: con un filamento nuovo le icone tornano gialle.
+- **Laser**: collegamento, occhiali giusti per il tuo laser, impostazioni della macchina, fuoco e
+  prova del materiale. **CNC**: sicurezza, collegamento, prime mosse con la prova in aria, taglio
+  di prova su uno scarto.
+- Quello che FabCompass sa da solo diventa verde da solo; gli altri li segni tu con «Fatto», e con
+  «da rifare» se cambi testa, lente o materiale. Se stampi con i supporti senza aver fatto la prova
+  per quel filamento, te lo ricorda.
+
+**Supporti: tre prove nuove**
+
+- Serie **«Fine»**, con distanze da 0 a 0,16 mm, per i filamenti che si staccano bene già con la
+  distanza più piccola.
+- **Interfaccia in un altro filamento**: solo gli strati che toccano il pezzo nel secondo filamento
+  (per esempio PETG sotto il PLA), il resto del supporto nel filamento del pezzo. La distanza resta
+  0 e la prova sceglie quanto è fitta l'interfaccia; il valore si salva a parte.
+- **Prova dell'interfaccia**, con un filamento solo: righe rade si staccano facilmente, interfaccia
+  piena lascia il sotto liscio.
+- Ho misurato una cosa che vale la pena sapere: con un filamento solo le distanze escono esatte,
+  nelle stampe a più colori con la torre di spurgo OrcaSlicer le porta a 0 o a uno strato intero.
+
+**Accademia**: le risposte dei quiz ora sono mescolate (prima la giusta era quasi sempre la prima),
+una lezione nuova sui controlli e qualche testo corretto. In tutto 54 lezioni e 148 domande.
+
+**Cosa è provato.** Le nuove prove dei supporti le ho controllate nello slicer sulla Snapmaker U1,
+ma non le ho ancora stampate. L'aggiornamento invece l'ho provato davvero, questa volta con la finestra «Aggiorna ora»: dalla 0.7.1 alla 0.7.2 in circa 35 secondi. Passano tutti i 1751 test automatici.
+
+Le note complete sono nella
+[pagina della 0.7.2-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta).
 
 ### Versione 0.7.1-beta: si aggiorna da solo
 
@@ -428,8 +468,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.1-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
+1. Scarica **FabCompass_0.7.2-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
