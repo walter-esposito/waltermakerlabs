@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), the free program for 3D printing, CNC and laser guided step by step: what is new in 0.6.0-beta and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: what is new in 0.7.1-beta, which updates itself, and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-11
+updatedDate: 2026-12-12
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.6.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
+[**Download FabCompass 0.7.1-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [12 December 2026: version 0.7.1-beta, automatic updates and lasers over USB](#version-071-beta-it-updates-itself)
 - [11 December 2026: version 0.6.0-beta, colours on metal, xTool lasers and new ideas](#version-060-beta)
 - [10 December 2026: version 0.5.0-beta, supports fixed and layered light picture](#version-050-beta)
 - [9 December 2026: version 0.4.0-beta, new name FabCompass](#version-040-beta)
@@ -128,6 +129,42 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.1-beta: it updates itself
+
+Released on **12 December 2026**, together with 0.7.0-beta. **From 0.7.0 FabCompass updates
+itself**: on launch it checks for a new version and asks "Update now" or "Later". If you choose to
+update, it downloads the new version, checks its signature, closes, installs and reopens. Settings,
+calibrations and saved jobs stay where they are. If a machine is running, choose "Later". 0.7.1 was
+made exactly to test this: 0.7.0 installed on a Windows 11 PC updated itself in less than a minute.
+
+**Lasers and CNCs over USB**
+
+- New **"Connect the laser"** tab, for USB diode lasers (Ortur, Atomstack, Sculpfun, Creality
+  Falcon, Longer, Mecpow…): choose the USB port and FabCompass reads the machine's settings, without
+  moving it and without turning on the laser. Then it tells you what to fix:
+  - **$32, laser mode**: if it is off, the laser leaves burnt spots in the corners. FabCompass
+    turns it on in the machine, only if you ask.
+  - **$30, maximum power**: the machine and FabCompass must use the same value, otherwise
+    engravings come out too dark or too light.
+  - **Area and maximum speeds**: your machine's real values replace the ones from the makers'
+    sites.
+- **Important fix**: up to 0.6 the USB port could not be chosen in the app, so direct sending to
+  Grbl lasers and CNCs over USB did not start. Now you choose the port in the "Before starting the
+  job" step or in the new tab. This also applies to Grbl CNCs such as the 3018.
+
+**"How did it go?"**: at the end of every job you can log whether it went well, so-so or badly,
+with a note. It stays on your PC and, if you like, one click opens a GitHub issue already filled in.
+
+**Academy**: one new lesson with quiz on connecting lasers over USB. 53 lessons and 143 questions in
+all.
+
+**What is tested.** I really tested the automatic update. The USB connection only with a simulated
+Grbl board: I don't own a diode laser yet. All 1746 automatic tests pass.
+
+The full notes are on the
+[0.7.1-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta) and
+[0.7.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.0-beta) pages.
 
 ### Version 0.6.0-beta
 
@@ -376,7 +413,7 @@ I prefer to say it clearly, because this is a beta.
 | Makera Carvera and Carvera Air | **Never tested on a real machine**: commands checked against the official firmware and a simulator |
 | G-code lasers (Mecpow X5 Pro, Z1 module) | **Never tested on a real laser** |
 | Galvo lasers and crystal, colours on metal with the B4 | **No real laser job yet**, only the board simulator |
-| xTool and common lasers (Ortur, Atomstack, Sculpfun, Creality, Longer…) | **Never tested**: sizes from the makers' sites, xTool Wi‑Fi only on a simulated machine |
+| xTool and common lasers (Ortur, Atomstack, Sculpfun, Creality, Longer…) | **Never tested**: sizes from the makers' sites, xTool Wi‑Fi and the USB connection only on simulated machines |
 
 Besides the machines there are more than 1700 automatic tests that check the G-code for CNC, laser
 and 3D printing. The laser is the weak spot, though: **no laser job has been run on a real machine
@@ -388,8 +425,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.6.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
+1. Download **FabCompass_0.7.1-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -397,6 +434,8 @@ with FabCompass is the next step.
    OrcaSlicer, free, installed separately: the guide explains how.
 4. If Windows asks for network permission, allow it: it is used to find the machines on your home
    network.
+
+After installing it you no longer need to download it by hand: new versions arrive by themselves.
 
 For now there is only the Windows version. **macOS and Linux will come as soon as the beta is
 over.**

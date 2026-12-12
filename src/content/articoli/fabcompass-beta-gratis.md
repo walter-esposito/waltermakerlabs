@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), il programma gratuito per stampa 3D, CNC e laser guidati passo passo: novità della 0.6.0-beta e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.1-beta, che si aggiorna da sola, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-11
+updatedDate: 2026-12-12
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.6.0-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
+[**Scarica FabCompass 0.7.1-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [12 dicembre 2026: versione 0.7.1-beta, aggiornamenti automatici e laser via USB](#versione-071-beta-si-aggiorna-da-solo)
 - [11 dicembre 2026: versione 0.6.0-beta, colori sul metallo, laser xTool e idee nuove](#versione-060-beta)
 - [10 dicembre 2026: versione 0.5.0-beta, supporti corretti e quadro a strati](#versione-050-beta)
 - [9 dicembre 2026: versione 0.4.0-beta, nuovo nome FabCompass](#versione-040-beta)
@@ -125,6 +126,43 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.1-beta: si aggiorna da solo
+
+Uscita il **12 dicembre 2026**, insieme alla 0.7.0-beta. **Dalla 0.7.0 FabCompass si aggiorna da
+solo**: all'avvio controlla se c'è una versione nuova e chiede «Aggiorna ora» o «Più tardi». Se
+scegli di aggiornare scarica la versione nuova, controlla la firma, si chiude, installa e si riapre.
+Impostazioni, calibrazioni e lavori salvati restano dove sono. Se una macchina sta lavorando,
+scegli «Più tardi». La 0.7.1 è servita proprio a provarlo: la 0.7.0 installata su un PC Windows 11
+si è aggiornata da sola in meno di un minuto.
+
+**Laser e CNC via USB**
+
+- Scheda nuova **«Collega il laser»**, per i laser a diodo via USB (Ortur, Atomstack, Sculpfun,
+  Creality Falcon, Longer, Mecpow…): scegli la porta USB e FabCompass legge le impostazioni della
+  macchina, senza muoverla e senza accendere il laser. Poi ti dice cosa sistemare:
+  - **$32, modalità laser**: se è spenta il laser lascia punti bruciati negli angoli. FabCompass la
+    accende sulla macchina, solo se glielo chiedi.
+  - **$30, potenza massima**: macchina e FabCompass devono usare lo stesso valore, altrimenti le
+    incisioni vengono troppo scure o troppo chiare.
+  - **Area e velocità massime**: le misure vere della tua macchina prendono il posto di quelle dei
+    siti dei produttori.
+- **Correzione importante**: fino alla 0.6 la porta USB non si poteva scegliere dall'app, quindi
+  l'invio diretto ai laser e alle CNC Grbl via USB non partiva. Ora la porta si sceglie nel passo
+  «Prima di avviare il lavoro» o nella scheda nuova. Vale anche per le CNC Grbl come la 3018.
+
+**«Com'è andata?»**: alla fine di ogni lavoro puoi segnare se è andata bene, così così o male, con
+una nota. Resta sul tuo PC e, se vuoi, con un clic apri una segnalazione su GitHub già compilata.
+
+**Accademia**: una lezione nuova con quiz sul collegamento USB dei laser. In tutto 53 lezioni e 143
+domande.
+
+**Cosa è provato.** L'aggiornamento automatico l'ho provato davvero. Il collegamento USB solo con una
+scheda Grbl simulata: non ho ancora un laser a diodo. Passano tutti i 1746 test automatici.
+
+Le note complete sono nelle pagine della
+[0.7.1-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta) e della
+[0.7.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.0-beta).
 
 ### Versione 0.6.0-beta
 
@@ -378,7 +416,7 @@ Preferisco dirlo chiaramente, perché è una beta.
 | Makera Carvera e Carvera Air | **Mai provate su una macchina vera**: comandi controllati sul firmware ufficiale e su un simulatore |
 | Laser a G-code (Mecpow X5 Pro, modulo della Z1) | **Mai provato su un laser vero** |
 | Laser galvo e cristallo, colori sul metallo col B4 | **Nessun lavoro laser vero**, solo il simulatore della scheda |
-| Laser xTool e laser diffusi (Ortur, Atomstack, Sculpfun, Creality, Longer…) | **Mai provati**: misure dai siti dei produttori, Wi‑Fi xTool solo con una macchina simulata |
+| Laser xTool e laser diffusi (Ortur, Atomstack, Sculpfun, Creality, Longer…) | **Mai provati**: misure dai siti dei produttori, Wi‑Fi xTool e collegamento USB solo con macchine simulate |
 
 Oltre alle macchine ci sono più di 1700 test automatici, che controllano il G-code di CNC, laser e
 stampa 3D. Il laser però è il punto debole: **nessun lavoro laser è ancora stato fatto su una
@@ -390,8 +428,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.6.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.6.0-beta)
+1. Scarica **FabCompass_0.7.1-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.1-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -399,6 +437,8 @@ con FabCompass sarà il prossimo passo.
    che si installa a parte: la guida spiega come.
 4. Se Windows chiede il permesso per la rete, consentilo: serve a trovare le macchine collegate in
    casa.
+
+Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivano da sole.
 
 Per ora c'è solo la versione per Windows. **macOS e Linux arriveranno appena si esce dalla beta.**
 
