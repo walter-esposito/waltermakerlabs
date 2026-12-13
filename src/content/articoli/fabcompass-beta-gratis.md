@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.4-beta, con la tua città in rilievo con edifici e strade, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.5-beta, con la tua città in rilievo con edifici e strade, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.4-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
+[**Scarica FabCompass 0.7.5-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [13 dicembre 2026: versione 0.7.5-beta, gli edifici della mappa ora escono anche nell'app installata](#versione-075-beta-correzione-degli-edifici)
 - [13 dicembre 2026: versione 0.7.4-beta, la tua città in rilievo con edifici e strade, e mappa della nazione sul PC](#versione-074-beta-la-tua-città-in-rilievo)
 - [13 dicembre 2026: versione 0.7.3-beta, calibrazione rapida e bobine calibrate nel Magazzino](#versione-073-beta-calibrazione-rapida)
 - [13 dicembre 2026: versione 0.7.2-beta, controlli di ogni macchina e prove dei supporti](#versione-072-beta-i-controlli-di-ogni-macchina)
@@ -129,6 +130,17 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.5-beta: correzione degli edifici
+
+Uscita il **13 dicembre 2026**, qualche ora dopo la 0.7.4. Nell'app installata la mappa in rilievo dava
+«HTTP 500» appena sceglievi gli edifici: durante la preparazione dell'installatore era entrata una
+versione nuova di una libreria per la geometria 3D che funziona in modo diverso. Lo stesso errore
+poteva fermare anche dividere i modelli grandi, un colore per pezzo, kit card e quadro a strati.
+Ora l'installatore usa la versione giusta e, se succede di nuovo, si ferma prima di arrivare a te.
+Chi ha la 0.7.0 o successiva la riceve da solo.
+
+Le note complete sono nella [pagina della 0.7.5-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta).
 
 ### Versione 0.7.4-beta: la tua città in rilievo
 
@@ -538,8 +550,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.4-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
+1. Scarica **FabCompass_0.7.5-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.

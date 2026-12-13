@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.4-beta, your town in relief with buildings, and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.5-beta, your town in relief with buildings, and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.4-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
+[**Download FabCompass 0.7.5-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [13 December 2026: version 0.7.5-beta, map buildings now work in the installed app too](#version-075-beta-buildings-fix)
 - [13 December 2026: version 0.7.4-beta, your town in relief with buildings and roads, and a country map on your PC](#version-074-beta-your-town-in-relief)
 - [13 December 2026: version 0.7.3-beta, quick calibration and calibrated spools in the Inventory](#version-073-beta-quick-calibration)
 - [13 December 2026: version 0.7.2-beta, checks for every machine and support tests](#version-072-beta-checks-for-every-machine)
@@ -132,6 +133,17 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.5-beta: buildings fix
+
+Released on **13 December 2026**, a few hours after 0.7.4. In the installed app the relief map showed
+«HTTP 500» as soon as you chose buildings: while the installer was being built, a new version of a 3D
+geometry library slipped in and it works differently. The same error could also stop splitting big
+models, one colour per part, kit card and the layered light picture. The installer now uses the right
+version and, if it happens again, stops before it reaches you. If you have 0.7.0 or later, it updates
+by itself.
+
+Full notes are on the [0.7.5-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta).
 
 ### Version 0.7.4-beta: your town in relief
 
@@ -533,8 +545,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.4-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
+1. Download **FabCompass_0.7.5-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
