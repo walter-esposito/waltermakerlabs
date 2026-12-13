@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.2-beta, with checks for every machine, and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.3-beta, with quick calibration, and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.2-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
+[**Download FabCompass 0.7.3-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [13 December 2026: version 0.7.3-beta, quick calibration and calibrated spools in the Inventory](#version-073-beta-quick-calibration)
 - [13 December 2026: version 0.7.2-beta, checks for every machine and support tests](#version-072-beta-checks-for-every-machine)
 - [12 December 2026: version 0.7.1-beta, automatic updates and lasers over USB](#version-071-beta-it-updates-itself)
 - [11 December 2026: version 0.6.0-beta, colours on metal, xTool lasers and new ideas](#version-060-beta)
@@ -72,7 +73,7 @@ the machine. If you come from 3D printing, CNC is explained with the same words,
 - A plate with several different objects, arranged by itself for your printer.
 - **Figurine from a photo**: from a photo of a person, a big-headed colour figurine, with hair,
   beard, glasses and clothes chosen from a kit.
-- Multicolour prints, guided calibrations (temperature, flow, retraction) and, on networked
+- Multicolour prints, guided calibrations (temperature, flow, retraction, supports, even in just two prints) and, on networked
   printers, sending, pausing, camera and timelapse.
 
 **CNC**
@@ -130,6 +131,41 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.3-beta: quick calibration
+
+Released on **13 December 2026**, a few hours after 0.7.2. If you have 0.7.0 or later it arrives by
+itself: on launch FabCompass asks "Update now" or "Later".
+
+**Quick calibration of a new filament**: two prints instead of five. First the temperature tower, on
+its own, because temperature applies to the whole plate. Then one plate with 5 small blocks for
+flow, 5 small shelves for supports and the retraction tower: about 25 g of filament and an hour on
+the Snapmaker U1. Each block has its own flow, set piece by piece in the slicer; at the end you pick
+the best ones and save everything together. Pressure advance stays a separate test.
+
+**Calibrations linked to the real filament**
+
+- After each calibration you choose the filament's **brand, type and colour** from the spools in the
+  Inventory; if the spool isn't there you add it right away.
+- In the **Inventory** every spool shows whether it's calibrated on each printer. The same brand and
+  type apply to every colour.
+- Two brands on the same OrcaSlicer profile no longer overwrite each other: "Use these
+  calibrations" puts back the values of the one you're using.
+
+**What's new, at every update**: from this version the "Update now" window lists the changes, in
+Italian or English depending on the Windows language, and after updating FabCompass shows them once.
+Coming from 0.7.2 you see them after the update; inside the question they'll show up from the next
+version.
+
+**Academy**: the lesson on the order of calibrations explains the quick test and the Inventory, with
+three new questions. 54 lessons, 151 questions and 101 tools in total.
+
+**What is tested.** I measured in the U1 and A1 mini G-code that per-piece flow comes out exact
+(0.90, 0.95, 1.00, 1.05 and 1.10), but I haven't printed the plate yet. All 1753 automatic tests
+pass.
+
+The full notes are on the
+[0.7.3-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta).
 
 ### Version 0.7.2-beta: checks for every machine
 
@@ -464,8 +500,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.2-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
+1. Download **FabCompass_0.7.3-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

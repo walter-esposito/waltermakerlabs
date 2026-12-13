@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.2-beta, con i controlli di ogni macchina, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.3-beta, con la calibrazione rapida, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.2-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
+[**Scarica FabCompass 0.7.3-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [13 dicembre 2026: versione 0.7.3-beta, calibrazione rapida e bobine calibrate nel Magazzino](#versione-073-beta-calibrazione-rapida)
 - [13 dicembre 2026: versione 0.7.2-beta, controlli di ogni macchina e prove dei supporti](#versione-072-beta-i-controlli-di-ogni-macchina)
 - [12 dicembre 2026: versione 0.7.1-beta, aggiornamenti automatici e laser via USB](#versione-071-beta-si-aggiorna-da-solo)
 - [11 dicembre 2026: versione 0.6.0-beta, colori sul metallo, laser xTool e idee nuove](#versione-060-beta)
@@ -70,7 +71,7 @@ macchina. Chi arriva dalla stampa 3D trova la CNC spiegata con le stesse parole,
 - Un piatto con più oggetti diversi, disposti da soli in base alla stampante.
 - **Pupazzetto da foto**: dalla foto di una persona un pupazzetto a colori con la testa grande, con
   capelli, barba, occhiali e vestiti scelti da un kit.
-- Stampe multicolore, calibrazioni guidate (temperatura, flusso, retrazione) e, sulle stampanti
+- Stampe multicolore, calibrazioni guidate (temperatura, flusso, retrazione, supporti, anche in due sole stampe) e, sulle stampanti
   collegate in rete, invio, pausa, fotocamera e timelapse.
 
 **CNC**
@@ -127,6 +128,41 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.3-beta: calibrazione rapida
+
+Uscita il **13 dicembre 2026**, poche ore dopo la 0.7.2. Chi ha la 0.7.0 o successiva la riceve da
+solo: all'avvio FabCompass chiede «Aggiorna ora» o «Più tardi».
+
+**Calibrazione rapida di un filamento nuovo**: due stampe invece di cinque. Prima la torre della
+temperatura, da sola, perché la temperatura vale per tutto il piatto. Poi un piatto con 5 blocchetti
+per il flusso, 5 mensoline per i supporti e la torre della retrazione: circa 25 g di filamento e
+un'ora sulla Snapmaker U1. Ogni blocchetto ha il suo flusso, impostato pezzo per pezzo nello slicer;
+alla fine scegli i migliori e salvi tutto insieme. Il pressure advance resta una prova a parte.
+
+**Calibrazioni legate al filamento vero**
+
+- Dopo ogni calibrazione scegli **marca, tipo e colore** del filamento fra le bobine del Magazzino;
+  se la bobina non c'è la aggiungi da lì.
+- Nel **Magazzino** ogni bobina mostra se è calibrata su ogni stampante. Stessa marca e stesso tipo
+  valgono per tutti i colori.
+- Due marche sullo stesso profilo di OrcaSlicer non si cancellano più a vicenda: «Usa queste
+  calibrazioni» rimette i valori di quella che stai usando.
+
+**Novità a ogni aggiornamento**: da questa versione la finestra «Aggiorna ora» mostra l'elenco delle
+novità, in italiano o in inglese secondo la lingua di Windows, e dopo l'aggiornamento FabCompass le
+fa vedere una volta. Per chi passa dalla 0.7.2 si vedono dopo l'aggiornamento; dentro la domanda
+compariranno dalla prossima versione.
+
+**Accademia**: la lezione sull'ordine delle calibrazioni spiega la prova rapida e il Magazzino, con
+tre domande nuove. In tutto 54 lezioni, 151 domande e 101 strumenti.
+
+**Cosa è provato.** Ho misurato nel G-code della U1 e dell'A1 mini che il flusso pezzo per pezzo
+esce esatto (0,90, 0,95, 1,00, 1,05 e 1,10), ma il piatto non l'ho ancora stampato. Passano tutti i
+1753 test automatici.
+
+Le note complete sono nella
+[pagina della 0.7.3-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta).
 
 ### Versione 0.7.2-beta: i controlli di ogni macchina
 
@@ -468,8 +504,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.2-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.2-beta)
+1. Scarica **FabCompass_0.7.3-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
