@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.3-beta, with quick calibration, and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.4-beta, your town in relief with buildings, and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.3-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
+[**Download FabCompass 0.7.4-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [13 December 2026: version 0.7.4-beta, your town in relief with buildings and roads, and a country map on your PC](#version-074-beta-your-town-in-relief)
 - [13 December 2026: version 0.7.3-beta, quick calibration and calibrated spools in the Inventory](#version-073-beta-quick-calibration)
 - [13 December 2026: version 0.7.2-beta, checks for every machine and support tests](#version-072-beta-checks-for-every-machine)
 - [12 December 2026: version 0.7.1-beta, automatic updates and lasers over USB](#version-071-beta-it-updates-itself)
@@ -131,6 +132,38 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.4-beta: your town in relief
+
+Released on **13 December 2026**. If you have 0.7.0 or later it arrives by itself; if you already
+have 0.7.3 the "Update now" question lists the changes.
+
+**Relief map with roads, water and buildings**: on top of the terrain you can add OpenStreetMap
+roads, water and **buildings**, each as a separate part in its own colour. Buildings get their real
+height when OpenStreetMap knows it (or the floors), otherwise a typical height. With buildings the
+area is 0.5 to 3 km: from further away houses would be thinner than the nozzle. The top view is now
+shaded like a topographic map (it used to come out striped), and searching a town like "Chieti" no
+longer lands in the middle of the province, in the countryside.
+
+**More reliable OpenStreetMap**: roads and buildings are requested from four servers, a busy one is
+skipped, and everything already downloaded stays saved on the PC.
+
+**Country map on your PC (optional)**: download your country's or region's map from Geofabrik once
+(Italy is split into five) and from then on buildings, roads, water and the place search work
+without the OpenStreetMap servers. For southern Italy: 426 MB to download, about 12 minutes, 800 MB
+on the PC.
+
+**Christmas ornament**: in the heart, star and tree the name went over the edge and got cut; now it
+fits entirely.
+
+**Academy**: the maps lesson has two new questions. 54 lessons, 153 questions and 101 tools in all.
+
+**What's tested.** Chieti with 1112 buildings, checked in the app in 3D and from above, and the
+southern Italy map prepared on the PC (3.17 million buildings); not printed yet. All 1764 automated
+tests pass.
+
+Full notes are on the
+[0.7.4-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta).
 
 ### Version 0.7.3-beta: quick calibration
 
@@ -500,8 +533,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.3-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
+1. Download **FabCompass_0.7.4-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

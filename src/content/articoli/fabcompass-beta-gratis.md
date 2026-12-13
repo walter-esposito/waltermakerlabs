@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati passo passo: novità della 0.7.3-beta, con la calibrazione rapida, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.4-beta, con la tua città in rilievo con edifici e strade, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.3-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
+[**Scarica FabCompass 0.7.4-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [13 dicembre 2026: versione 0.7.4-beta, la tua città in rilievo con edifici e strade, e mappa della nazione sul PC](#versione-074-beta-la-tua-città-in-rilievo)
 - [13 dicembre 2026: versione 0.7.3-beta, calibrazione rapida e bobine calibrate nel Magazzino](#versione-073-beta-calibrazione-rapida)
 - [13 dicembre 2026: versione 0.7.2-beta, controlli di ogni macchina e prove dei supporti](#versione-072-beta-i-controlli-di-ogni-macchina)
 - [12 dicembre 2026: versione 0.7.1-beta, aggiornamenti automatici e laser via USB](#versione-071-beta-si-aggiorna-da-solo)
@@ -128,6 +129,39 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.4-beta: la tua città in rilievo
+
+Uscita il **13 dicembre 2026**. Chi ha la 0.7.0 o successiva la riceve da solo; chi ha già la 0.7.3
+vede l'elenco delle novità direttamente nella domanda «Aggiorna ora».
+
+**Mappa in rilievo con strade, acqua ed edifici**: sopra il terreno puoi mettere le strade, l'acqua
+e gli **edifici** di OpenStreetMap, ognuno come pezzo a parte nel suo colore. Gli edifici hanno
+l'altezza vera quando OpenStreetMap la conosce (o i piani), altrimenti un'altezza tipica. Con gli
+edifici la zona va da 0,5 a 3 km: da più lontano le case sarebbero più sottili dell'ugello. La vista
+dall'alto ora è ombreggiata come una carta topografica (prima veniva a righe), e cercando una città
+come «Chieti» non finisce più al centro della provincia, in campagna.
+
+**OpenStreetMap più affidabile**: strade ed edifici si chiedono a quattro server, chi è occupato viene
+saltato, e tutto quello già scaricato resta salvato sul PC.
+
+**Mappa della nazione sul PC (facoltativa)**: scarichi una volta da Geofabrik la mappa della tua
+nazione o della tua regione (l'Italia è divisa in cinque) e da lì in poi edifici, strade, acqua e
+ricerca del luogo funzionano senza i server di OpenStreetMap. Per l'Italia del Sud: 426 MB da
+scaricare, circa 12 minuti, 800 MB sul PC.
+
+**Decorazione di Natale**: nel cuore, nella stella e nell'alberello il nome usciva dal bordo ed era
+tagliato; ora entra tutto.
+
+**Accademia**: la lezione sulle mappe ha due domande nuove. In tutto 54 lezioni, 153 domande e 101
+strumenti.
+
+**Cosa è provato.** Chieti con 1112 edifici, vista nell'app in 3D e dall'alto, e la mappa del Sud
+Italia preparata sul PC (3,17 milioni di edifici); non l'ho ancora stampata. Passano tutti i 1764
+test automatici.
+
+Le note complete sono nella
+[pagina della 0.7.4-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta).
 
 ### Versione 0.7.3-beta: calibrazione rapida
 
@@ -504,8 +538,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.3-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.3-beta)
+1. Scarica **FabCompass_0.7.4-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.4-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
