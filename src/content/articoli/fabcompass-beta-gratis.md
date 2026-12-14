@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.6-beta, con dadi da 4 a 20 facce e città in rilievo, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.7-beta, livellamento e calibrazione prima di stampare, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.6-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
+[**Scarica FabCompass 0.7.7-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [14 dicembre 2026: versione 0.7.7-beta, livellamento e calibrazione del flusso prima di stampare, archi dei DXF](#versione-077-beta-prima-di-stampare)
 - [14 dicembre 2026: versione 0.7.6-beta, dadi da 4 a 20 facce con le immagini e case anche nei paesi piccoli](#versione-076-beta-dadi-da-4-a-20-facce)
 - [13 dicembre 2026: versione 0.7.5-beta, gli edifici della mappa ora escono anche nell'app installata](#versione-075-beta-correzione-degli-edifici)
 - [13 dicembre 2026: versione 0.7.4-beta, la tua città in rilievo con edifici e strade, e mappa della nazione sul PC](#versione-074-beta-la-tua-città-in-rilievo)
@@ -131,6 +132,25 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.7.7-beta: prima di stampare
+
+Uscita il **14 dicembre 2026**. Chi ha la 0.7.0 o successiva la riceve da solo.
+
+- **Prima di stampare**: accanto ad «Avvia stampa» ci sono delle caselle facoltative per il
+  livellamento del piatto, la calibrazione del flusso e, sulle Bambu Lab, il controllo delle
+  vibrazioni. Ogni casella spiega cosa fa e quanto tempo aggiunge, e le scelte restano salvate per
+  ogni stampante.
+- **Snapmaker U1**: finora, avviata da FabCompass, riusava il livellamento vecchio, perché il firmware
+  lo azzera dopo ogni stampa e va chiesto all'avvio. Ora lo rifà prima di ogni stampa.
+- **Spurgo**: nella pagina Stampa 3D, quando scegli più colori, puoi scegliere anche dove spurgare al
+  cambio colore.
+- **CNC e laser**: nei file DXF gli archi dentro le linee, come gli angoli arrotondati disegnati col
+  CAD, ora diventano curve vere. Prima uscivano tagliati di sbieco.
+- La pagina del progetto su GitHub ora è prima in inglese e poi in italiano.
+
+Le scelte prima della stampa non le ho ancora provate sulle mie stampanti. Le note complete sono
+nella [pagina della 0.7.7-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta).
 
 ### Versione 0.7.6-beta: dadi da 4 a 20 facce
 
@@ -568,8 +588,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.6-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
+1. Scarica **FabCompass_0.7.7-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.

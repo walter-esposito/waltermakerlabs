@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.6-beta, 4-20 sided dice, towns in relief, and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.7-beta, leveling and flow calibration before printing, and setup."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.6-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
+[**Download FabCompass 0.7.7-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [14 December 2026: version 0.7.7-beta, bed leveling and flow calibration before printing, DXF arcs](#version-077-beta-before-printing)
 - [14 December 2026: version 0.7.6-beta, dice from 4 to 20 faces with pictures, and houses in small towns too](#version-076-beta-dice-from-4-to-20-faces)
 - [13 December 2026: version 0.7.5-beta, map buildings now work in the installed app too](#version-075-beta-buildings-fix)
 - [13 December 2026: version 0.7.4-beta, your town in relief with buildings and roads, and a country map on your PC](#version-074-beta-your-town-in-relief)
@@ -134,6 +135,24 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.7-beta: before printing
+
+Released on **14 December 2026**. If you have 0.7.0 or later, it updates by itself.
+
+- **Before printing**: next to «Start print» there are optional checkboxes for bed leveling, flow
+  calibration and, on Bambu Lab printers, the vibration check. Each one explains what it does and how
+  much time it adds, and the choices are saved for each printer.
+- **Snapmaker U1**: until now, when started from FabCompass, it reused the old leveling, because the
+  firmware clears it after every print and it must be requested at start. Now it levels again before
+  every print.
+- **Purge**: on the 3D printing page, when you choose several colours, you can also choose where to
+  purge at colour changes.
+- **CNC and laser**: in DXF files, arcs inside polylines, like rounded corners drawn in CAD, now become
+  real curves. Before, the corners came out cut off.
+- The project page on GitHub is now in English first, then Italian.
+
+I haven't tried the before-printing choices on my printers yet. Full notes are on the [0.7.7-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta).
 
 ### Version 0.7.6-beta: dice from 4 to 20 faces
 
@@ -562,8 +581,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.6-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
+1. Download **FabCompass_0.7.7-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
