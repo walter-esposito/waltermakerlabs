@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.5-beta, your town in relief with buildings, and how to install it."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.6-beta, 4-20 sided dice, towns in relief, and how to install it."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.5-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
+[**Download FabCompass 0.7.6-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [14 December 2026: version 0.7.6-beta, dice from 4 to 20 faces with pictures, and houses in small towns too](#version-076-beta-dice-from-4-to-20-faces)
 - [13 December 2026: version 0.7.5-beta, map buildings now work in the installed app too](#version-075-beta-buildings-fix)
 - [13 December 2026: version 0.7.4-beta, your town in relief with buildings and roads, and a country map on your PC](#version-074-beta-your-town-in-relief)
 - [13 December 2026: version 0.7.3-beta, quick calibration and calibrated spools in the Inventory](#version-073-beta-quick-calibration)
@@ -133,6 +134,22 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.7.6-beta: dice from 4 to 20 faces
+
+Released on **14 December 2026**. If you have 0.7.0 or later, it updates by itself.
+
+- **Game die**: now with 4, 6, 8, 10, 12 or 20 faces. Opposite faces always add up to the same number,
+  like real dice, and the 6 and the 9 have a line underneath. On the faces you can put numbers, your
+  own words or **small pictures** (heart, star, moon, house… or your own drawing), printed in a second
+  colour. The 6-sided die stays as before.
+- **Relief map**: in towns where OpenStreetMap only has roads, the buildings Microsoft recognised in
+  satellite photos are added, only where they are missing. Casalincontrada, near Chieti, goes from 26
+  to 302 buildings. You can always choose «OpenStreetMap only».
+- **Small houses**: those smaller than the nozzle are widened just enough to print them, instead of
+  disappearing.
+
+I haven't printed the new dice and maps yet. Full notes are on the [0.7.6-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta).
 
 ### Version 0.7.5-beta: buildings fix
 
@@ -545,8 +562,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.5-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.5-beta)
+1. Download **FabCompass_0.7.6-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.6-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
