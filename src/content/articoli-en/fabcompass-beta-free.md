@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.7.7-beta, leveling and flow calibration before printing, and setup."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.8.0-beta, printed fashion, belts, shoes, sneakers, and setup."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-14
+updatedDate: 2026-12-15
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.7.7-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
+[**Download FabCompass 0.8.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [15 December 2026: version 0.8.0-beta, fashion and fabrics: bag, clothes, belts, shoes, sneakers and a fly curtain](#version-080-beta-fashion-and-fabrics)
 - [14 December 2026: version 0.7.7-beta, bed leveling and flow calibration before printing, DXF arcs](#version-077-beta-before-printing)
 - [14 December 2026: version 0.7.6-beta, dice from 4 to 20 faces with pictures, and houses in small towns too](#version-076-beta-dice-from-4-to-20-faces)
 - [13 December 2026: version 0.7.5-beta, map buildings now work in the installed app too](#version-075-beta-buildings-fix)
@@ -135,6 +136,36 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.8.0-beta: fashion and fabrics
+
+Released on **15 December 2026**. If you have 0.7.0 or later, it updates by itself.
+
+There's a new group, **Fashion and fabrics**, with things to wear and to use at home. Almost all of them
+come off the printer already joined, with no supports, and there's always a small test to print first.
+
+- **Chainmail fabric**: links already hooked together, printed in one piece, that drape like cloth.
+- **Printing on tulle**: the printer stops by itself after two layers, you lay the tulle and it carries
+  on over it (scales, hexagons, stars, hearts, flowers…).
+- **Assemble-it-yourself bag**: flat panels joined by hinges with a piece of filament as the pin, with
+  handles, a lid and magnets.
+- **Clothing panels**: a panelled skirt, a top or a free panel in chainmail fabric to your measurements,
+  split into numbered plates.
+- **Link belt**: with filament pins, or **coiled and printed in a single piece**, standing up, with the
+  hinges already one inside the other. It comes out joined and handles tension better.
+- **TPU shoes in your size**: slippers, flip-flops, sandals, a loafer-style closed shoe and **mesh
+  sneakers**, with laces or laceless, sock style. The shape starts from the foot, and the diamond mesh
+  lets it bend and breathe.
+- **Plate-link fly curtain**: the double-diamond plates come out already joined in strands, sized to
+  your door (my own design in the style of the old ones).
+- **Describe it and AI draws it**: now also works with an AI on your PC (Ollama, LM Studio, vLLM),
+  without Claude.
+- If a part doesn't fit the plate, FabCompass says so clearly before preparing the print. On Bambu Lab
+  printers, pauses and manual filament changes now work too.
+
+Every idea has its own lesson with a quiz in the Academy. I prepared them all with OrcaSlicer, but **I
+haven't printed them yet**: if you try them, tell me how it went. Full notes are on the
+[0.8.0-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta).
 
 ### Version 0.7.7-beta: before printing
 
@@ -581,8 +612,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.7.7-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
+1. Download **FabCompass_0.8.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.

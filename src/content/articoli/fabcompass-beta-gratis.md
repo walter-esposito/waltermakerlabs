@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.7.7-beta, livellamento e calibrazione prima di stampare, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.0-beta, moda stampata, cinture, scarpe, sneaker e tenda, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-14
+updatedDate: 2026-12-15
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.7.7-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
+[**Scarica FabCompass 0.8.0-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [15 dicembre 2026: versione 0.8.0-beta, moda e tessuti: borsa, vestiti, cinture, scarpe, sneaker e tenda antimosche](#versione-080-beta-moda-e-tessuti)
 - [14 dicembre 2026: versione 0.7.7-beta, livellamento e calibrazione del flusso prima di stampare, archi dei DXF](#versione-077-beta-prima-di-stampare)
 - [14 dicembre 2026: versione 0.7.6-beta, dadi da 4 a 20 facce con le immagini e case anche nei paesi piccoli](#versione-076-beta-dadi-da-4-a-20-facce)
 - [13 dicembre 2026: versione 0.7.5-beta, gli edifici della mappa ora escono anche nell'app installata](#versione-075-beta-correzione-degli-edifici)
@@ -132,6 +133,36 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.8.0-beta: moda e tessuti
+
+Uscita il **15 dicembre 2026**. Chi ha la 0.7.0 o successiva la riceve da solo.
+
+C'è un gruppo nuovo, **Moda e tessuti**, con cose da indossare e da usare in casa. Quasi tutte escono
+dalla stampante già unite, senza supporti, e c'è sempre una prova piccola da fare prima.
+
+- **Tessuto a maglie**: maglie già agganciate stampate in un pezzo solo, che si piegano come una stoffa.
+- **Stampa sul tulle**: la stampante si ferma da sola dopo due strati, tu stendi il tulle e lei continua
+  sopra (squame, esagoni, stelle, cuori, fiori…).
+- **Borsa montabile**: pannelli piatti uniti da cerniere con un pezzo di filamento come perno, con
+  manici, coperchio e calamite.
+- **Pannelli per vestiti**: gonna a teli, top o pannello libero in tessuto a maglie sulle tue misure,
+  divisi in piatti numerati.
+- **Cintura a maglie**: con i perni di filamento oppure **arrotolata e stampata in un pezzo solo**, in
+  piedi, con le cerniere già una dentro l'altra. Esce unita e regge meglio la trazione.
+- **Scarpe in TPU sul tuo numero**: ciabatte, infradito, sandali, una scarpa chiusa tipo mocassino e
+  **sneaker traforate**, con i lacci o senza, tipo calzino. La forma nasce da quella del piede, e la
+  rete di rombi la fa piegare e respirare.
+- **Tenda antimosche a piastrine**: le piastrine a due rombi escono già unite in file, sulla misura
+  della tua porta (un disegno mio dello stesso genere di quelle di una volta).
+- **Descrivilo e lo disegna l'IA**: ora funziona anche con un'IA sul tuo PC (Ollama, LM Studio, vLLM),
+  senza Claude.
+- Se un pezzo non sta sul piatto, FabCompass lo dice in chiaro prima di preparare la stampa. Sulle
+  Bambu Lab ora funzionano anche le pause e i cambi filamento a mano.
+
+Ogni idea ha la sua lezione con il quiz in Accademia. Le ho preparate tutte con OrcaSlicer, ma **non le
+ho ancora stampate**: se le provi, raccontami com'è andata. Le note complete sono nella
+[pagina della 0.8.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta).
 
 ### Versione 0.7.7-beta: prima di stampare
 
@@ -588,8 +619,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.7.7-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.7.7-beta)
+1. Scarica **FabCompass_0.8.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
