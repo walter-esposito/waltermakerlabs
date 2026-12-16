@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.0-beta, moda stampata, cinture, scarpe, sneaker e tenda, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.1-beta, foto col laser galvo, moda stampata, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-15
+updatedDate: 2026-12-16
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.8.0-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
+[**Scarica FabCompass 0.8.1-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [16 dicembre 2026: versione 0.8.1-beta, foto incisa col laser galvo (ComMarker B4) e Monport UV Pro 6W](#versione-081-beta-foto-col-laser-galvo)
 - [15 dicembre 2026: versione 0.8.0-beta, moda e tessuti: borsa, vestiti, cinture, scarpe, sneaker e tenda antimosche](#versione-080-beta-moda-e-tessuti)
 - [14 dicembre 2026: versione 0.7.7-beta, livellamento e calibrazione del flusso prima di stampare, archi dei DXF](#versione-077-beta-prima-di-stampare)
 - [14 dicembre 2026: versione 0.7.6-beta, dadi da 4 a 20 facce con le immagini e case anche nei paesi piccoli](#versione-076-beta-dadi-da-4-a-20-facce)
@@ -133,6 +134,25 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.8.1-beta: foto col laser galvo
+
+Uscita il **16 dicembre 2026**. Chi ha la 0.7.0 o successiva la riceve da solo.
+
+- **Foto incisa anche con i laser galvo a fibra**, come il ComMarker B4 MOPA. Nella scheda «Foto» scegli
+  «Galvo a fibra»: la foto diventa puntini su righe fitte (da 0,04 a 0,08 mm) e va al laser con il cavo
+  USB, dopo la verifica della lente con la luce rossa e le conferme di sicurezza. Ci sono valori di
+  partenza per inox, alluminio anodizzato, ardesia e ottone; sui materiali dove il laser fa un segno
+  chiaro FabCompass incide le parti chiare, così la foto non esce in negativo.
+- **Monport UV Pro 6W** (serie GM UV): laser UV a 355 nm da 6 W con campo di 150 mm, per il cristallo e
+  le marcature fini. Ha una scheda BSL, non JCZ: FabCompass prepara i file (anche i puntini per il
+  cristallo) e il lavoro parte da BSLAppSimple o da LightBurn.
+- **Aggiornamenti con la barra**: dopo «Aggiorna ora» si apre una finestrella con la percentuale e i
+  MB scaricati. Prima non si vedeva niente e sembrava che il clic non avesse fatto nulla.
+
+Come per i colori sul metallo, l'invio diretto al B4 l'ho provato solo con il laser simulato: la prima
+volta incidi una foto piccola su un ritaglio. Note complete nella
+[pagina della 0.8.1-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta).
 
 ### Versione 0.8.0-beta: moda e tessuti
 
@@ -619,8 +639,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.8.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
+1. Scarica **FabCompass_0.8.1-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.

@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.8.0-beta, printed fashion, belts, shoes, sneakers, and setup."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.8.1-beta, galvo laser photos, printed fashion, and setup."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-15
+updatedDate: 2026-12-16
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.8.0-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
+[**Download FabCompass 0.8.1-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [16 December 2026: version 0.8.1-beta, photo engraving with galvo lasers (ComMarker B4) and Monport UV Pro 6W](#version-081-beta-photos-with-galvo-lasers)
 - [15 December 2026: version 0.8.0-beta, fashion and fabrics: bag, clothes, belts, shoes, sneakers and a fly curtain](#version-080-beta-fashion-and-fabrics)
 - [14 December 2026: version 0.7.7-beta, bed leveling and flow calibration before printing, DXF arcs](#version-077-beta-before-printing)
 - [14 December 2026: version 0.7.6-beta, dice from 4 to 20 faces with pictures, and houses in small towns too](#version-076-beta-dice-from-4-to-20-faces)
@@ -136,6 +137,25 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.8.1-beta: photos with galvo lasers
+
+Released on **16 December 2026**. If you have 0.7.0 or later, it updates by itself.
+
+- **Photo engraving with fibre galvo lasers too**, like the ComMarker B4 MOPA. In the «Photo» tab choose
+  «Fibre galvo»: the photo becomes dots on tight lines (0.04 to 0.08 mm) and goes to the laser over the
+  USB cable, after the lens check with the red light and the safety confirmations. There are starting
+  values for stainless steel, anodised aluminium, slate and brass; on materials where the laser leaves a
+  light mark FabCompass engraves the light parts, so the photo doesn't come out as a negative.
+- **Monport UV Pro 6W** (GM UV series): a 6 W, 355 nm UV laser with a 150 mm field, for crystal and fine
+  marking. It has a BSL board, not a JCZ one: FabCompass prepares the files (including the dots for
+  crystal) and the job starts from BSLAppSimple or LightBurn.
+- **Updates with a progress bar**: after «Update now» a small window shows the percentage and the MB
+  downloaded. Before, nothing showed up and it looked as if the click had done nothing.
+
+As with colours on metal, I've only tested direct sending to the B4 with the simulated laser: the first
+time, engrave a small photo on an offcut. Full notes on the
+[0.8.1-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta).
 
 ### Version 0.8.0-beta: fashion and fabrics
 
@@ -612,8 +632,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.8.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.0-beta)
+1. Download **FabCompass_0.8.1-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
