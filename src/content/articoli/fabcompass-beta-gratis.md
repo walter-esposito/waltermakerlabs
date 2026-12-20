@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.1-beta, foto col laser galvo, moda stampata, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.2-beta, versione per Linux, tenda antimosche, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-16
+updatedDate: 2026-12-20
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.8.1-beta per Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
+[**Scarica FabCompass 0.8.2-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [20 dicembre 2026: versione 0.8.2-beta, FabCompass anche per Linux e tenda antimosche come le piastrine vere](#versione-082-beta-anche-per-linux)
 - [16 dicembre 2026: versione 0.8.1-beta, foto incisa col laser galvo (ComMarker B4) e Monport UV Pro 6W](#versione-081-beta-foto-col-laser-galvo)
 - [15 dicembre 2026: versione 0.8.0-beta, moda e tessuti: borsa, vestiti, cinture, scarpe, sneaker e tenda antimosche](#versione-080-beta-moda-e-tessuti)
 - [14 dicembre 2026: versione 0.7.7-beta, livellamento e calibrazione del flusso prima di stampare, archi dei DXF](#versione-077-beta-prima-di-stampare)
@@ -134,6 +135,24 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.8.2-beta: anche per Linux
+
+Uscita il **20 dicembre 2026**. Chi ha la 0.7.0 o successiva su Windows la riceve da solo.
+
+- **FabCompass c'è anche per Linux.** Accanto all'installatore per Windows trovi l'**AppImage**, che va
+  su qualsiasi distribuzione e si aggiorna da solo, e il pacchetto **.deb** per Debian, Ubuntu e Mint.
+  È la prima versione: su GitHub controllo che il motore parta e mostri la pagina, ma su un PC Linux
+  vero non l'ho ancora provata. Le istruzioni sono in [Come installarlo](#come-installarlo).
+- **Tenda antimosche rifatta come le piastrine vere.** Ogni piastrina è una striscia sola con una
+  cerniera sottile in mezzo e una fessura a buco di serratura in ogni metà: la pieghi in due, ne infili
+  una metà di taglio nella fessura della piastrina di sopra, fai scendere la cerniera nel foro tondo e
+  la giri piatta. Resta agganciata senza colla e senza perni. I fianchi sono dritti, così tra le file
+  non passano le mosche. La versione di prima, con le file già unite, non era come le tende vere.
+
+Anche la tenda non è ancora stata stampata: comincia dalla «Prova», un attacco e due piastrine in PETG.
+Note complete nella
+[pagina della 0.8.2-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta).
 
 ### Versione 0.8.1-beta: foto col laser galvo
 
@@ -639,8 +658,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.8.1-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
+1. Scarica **FabCompass_0.8.2-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -651,7 +670,18 @@ con FabCompass sarà il prossimo passo.
 
 Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivano da sole.
 
-Per ora c'è solo la versione per Windows. **macOS e Linux arriveranno appena si esce dalla beta.**
+**Su Linux** (novità della 0.8.2-beta, non ancora provata su un PC vero) dalla stessa pagina scegli:
+
+- **FabCompass_0.8.2-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
+  (`chmod +x FabCompass_0.8.2-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
+- **FabCompass_0.8.2-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.8.2-beta_amd64.deb`.
+  Questo non si aggiorna da solo: le versioni nuove le scarichi tu.
+
+Per le macchine collegate col cavo USB il tuo utente deve stare nel gruppo `dialout`:
+`sudo usermod -aG dialout $USER`, poi esci e rientra. Se qualcosa non va, il registro è in
+`~/.orcaforge/logs/engine.log`.
+
+**macOS arriverà appena si esce dalla beta.**
 
 ## Software libero
 

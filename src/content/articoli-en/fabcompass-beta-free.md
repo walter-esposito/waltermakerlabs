@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.8.1-beta, galvo laser photos, printed fashion, and setup."
+description: "FabCompass (formerly OrcaForge), free 3D printing, CNC and laser guided step by step: new in 0.8.2-beta, a Linux version, the fly curtain, and setup."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-16
+updatedDate: 2026-12-20
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.8.1-beta for Windows**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
+[**Download FabCompass 0.8.2-beta for Windows and Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [20 December 2026: version 0.8.2-beta, FabCompass for Linux too and a fly curtain like the real links](#version-082-beta-linux-too)
 - [16 December 2026: version 0.8.1-beta, photo engraving with galvo lasers (ComMarker B4) and Monport UV Pro 6W](#version-081-beta-photos-with-galvo-lasers)
 - [15 December 2026: version 0.8.0-beta, fashion and fabrics: bag, clothes, belts, shoes, sneakers and a fly curtain](#version-080-beta-fashion-and-fabrics)
 - [14 December 2026: version 0.7.7-beta, bed leveling and flow calibration before printing, DXF arcs](#version-077-beta-before-printing)
@@ -137,6 +138,24 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.8.2-beta: Linux too
+
+Released on **20 December 2026**. If you have 0.7.0 or later on Windows, it updates by itself.
+
+- **FabCompass is available for Linux too.** Next to the Windows installer you'll find the
+  **AppImage**, which runs on any distribution and updates itself, and the **.deb** package for Debian,
+  Ubuntu and Mint. It's the first version: on GitHub I check that the engine starts and shows the page,
+  but I haven't tested it on a real Linux PC yet. Instructions in [How to install it](#how-to-install-it).
+- **Fly curtain redone like the real links.** Each link is a single strip with a thin hinge in the
+  middle and a keyhole slot in each half: fold it in two, slide one half edgewise through the slot of
+  the link above, let the hinge drop into the round hole and turn it flat. It stays hooked with no glue
+  and no pins. The sides are straight, so flies can't get between the strands. The previous version,
+  with strands already joined, wasn't like real curtains.
+
+The curtain hasn't been printed yet either: start with the «Test», a hanger and two links in PETG.
+Full notes on the
+[0.8.2-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta).
 
 ### Version 0.8.1-beta: photos with galvo lasers
 
@@ -632,8 +651,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.8.1-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.1-beta)
+1. Download **FabCompass_0.8.2-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -644,8 +663,18 @@ with FabCompass is the next step.
 
 After installing it you no longer need to download it by hand: new versions arrive by themselves.
 
-For now there is only the Windows version. **macOS and Linux will come as soon as the beta is
-over.**
+**On Linux** (new in 0.8.2-beta, not yet tested on a real PC) choose from the same page:
+
+- **FabCompass_0.8.2-beta_amd64.AppImage**, for any distribution: make it executable
+  (`chmod +x FabCompass_0.8.2-beta_amd64.AppImage`) and open it. It updates itself.
+- **FabCompass_0.8.2-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.8.2-beta_amd64.deb`.
+  This one doesn't update itself: you download new versions yourself.
+
+For machines connected with a USB cable your user must be in the `dialout` group:
+`sudo usermod -aG dialout $USER`, then log out and back in. If something goes wrong, the log is in
+`~/.orcaforge/logs/engine.log`.
+
+**macOS will come as soon as the beta is over.**
 
 ## Free software
 
