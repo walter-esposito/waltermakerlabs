@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.8.2-beta, versione per Linux, tenda antimosche, e come installarlo."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: novità della 0.9.0-beta, server sempre acceso e accesso dal telefono, e come installarlo."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-20
+updatedDate: 2026-12-23
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.8.2-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
+[**Scarica FabCompass 0.9.0-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.9.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [23 dicembre 2026: versione 0.9.0-beta, FabCompass sempre acceso e dal telefono](#versione-090-beta-sempre-acceso-e-dal-telefono)
 - [20 dicembre 2026: versione 0.8.2-beta, FabCompass anche per Linux e tenda antimosche come le piastrine vere](#versione-082-beta-anche-per-linux)
 - [16 dicembre 2026: versione 0.8.1-beta, foto incisa col laser galvo (ComMarker B4) e Monport UV Pro 6W](#versione-081-beta-foto-col-laser-galvo)
 - [15 dicembre 2026: versione 0.8.0-beta, moda e tessuti: borsa, vestiti, cinture, scarpe, sneaker e tenda antimosche](#versione-080-beta-moda-e-tessuti)
@@ -135,6 +136,21 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.9.0-beta: sempre acceso e dal telefono
+
+- **Dal telefono, anche fuori casa.** La nuova pagina «Server e telefono» ti guida in cinque passi con
+  [Tailscale](https://tailscale.com), una rete privata gratuita per uso personale: niente router da
+  configurare, inquadri un codice QR e metti FabCompass fra le app. Entra solo il tuo account.
+- **Modalità server (Windows).** Su un PC sempre acceso FabCompass parte con Windows e resta accanto
+  all'orologio, anche con la finestra chiusa e lo schermo spento. Dopo un riavvio riparte quando fai
+  l'accesso a Windows.
+- **Laser e CNC solo se sei lì.** Dal telefono partono solo se confermi di essere davanti alla macchina;
+  pausa e stop funzionano sempre. Per un'emergenza vale il pulsante sulla macchina.
+
+Le pagine si adattano allo schermo del telefono, ma sono ancora quelle del PC: le schermate fatte apposta
+arriveranno. **Non ho ancora provato l'accesso con un telefono vero.** Tutti i dettagli nella
+[pagina della 0.9.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.9.0-beta).
 
 ### Versione 0.8.2-beta: anche per Linux
 
@@ -658,8 +674,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.8.2-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.8.2-beta)
+1. Scarica **FabCompass_0.9.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.9.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -672,9 +688,9 @@ Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivan
 
 **Su Linux** (novità della 0.8.2-beta, non ancora provata su un PC vero) dalla stessa pagina scegli:
 
-- **FabCompass_0.8.2-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
-  (`chmod +x FabCompass_0.8.2-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
-- **FabCompass_0.8.2-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.8.2-beta_amd64.deb`.
+- **FabCompass_0.9.0-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
+  (`chmod +x FabCompass_0.9.0-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
+- **FabCompass_0.9.0-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.9.0-beta_amd64.deb`.
   Questo non si aggiorna da solo: le versioni nuove le scarichi tu.
 
 Per le macchine collegate col cavo USB il tuo utente deve stare nel gruppo `dialout`:
