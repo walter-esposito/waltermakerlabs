@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: 0.10.0-beta brings a phone view, print queues and the Kobra X over the network."
+description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: 0.10.1-beta brings a phone view, print queues and the Kobra X over the network."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.10.0-beta for Windows and Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.0-beta)
+[**Download FabCompass 0.10.1-beta for Windows and Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.1-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [25 December 2026: version 0.10.1-beta, first part on a real Kobra X](#version-0101-beta-the-kobra-x-really-prints)
 - [25 December 2026: version 0.10.0-beta, a phone view, print queues and the Kobra X over the network](#version-0100-beta-a-view-made-for-the-phone)
 - [23 December 2026: version 0.9.0-beta, FabCompass always on and on your phone](#version-090-beta-always-on-and-on-your-phone)
 - [20 December 2026: version 0.8.2-beta, FabCompass for Linux too and a fly curtain like the real links](#version-082-beta-linux-too)
@@ -141,6 +142,15 @@ them and your photos never leave your home. No subscriptions, no cloud.
 
 What changed in each version, newest first.
 
+### Version 0.10.1-beta: the Kobra X really prints
+
+- **Kobra X tested on a real printer.** In 0.10.0 file sending and the camera didn't work: fixed. I printed
+  the first part from FabCompass, with pause and resume. Stopping and multi-colour prints still need testing.
+- **Clearer preparation.** You see whether the printer is heating up or leveling the bed, not a made-up percentage.
+- **Phone.** The five buttons are on every page, and after the PC is updated the page reloads by itself.
+
+All the details are on the [0.10.1-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.1-beta).
+
 ### Version 0.10.0-beta: a view made for the phone
 
 - **A view made for the phone.** Large buttons and five sections at the bottom: Machines (camera,
@@ -153,7 +163,7 @@ What changed in each version, newest first.
   While it's on, the Anycubic app can't see the printer. The PC also needs Anycubic Slicer Next.
 - **Claude Code.** After you install it, «Check again» finds it right away.
 
-**I've only tested the Kobra X with a simulated printer**, not with a real one yet. All the details are on
+For the Kobra X use 0.10.1-beta, which fixes sending and the camera. All the details are on
 the [0.10.0-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.0-beta).
 
 ### Version 0.9.0-beta: always on and on your phone
@@ -683,8 +693,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.10.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.0-beta)
+1. Download **FabCompass_0.10.1-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.1-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -697,9 +707,9 @@ After installing it you no longer need to download it by hand: new versions arri
 
 **On Linux** (new in 0.8.2-beta, not yet tested on a real PC) choose from the same page:
 
-- **FabCompass_0.10.0-beta_amd64.AppImage**, for any distribution: make it executable
-  (`chmod +x FabCompass_0.10.0-beta_amd64.AppImage`) and open it. It updates itself.
-- **FabCompass_0.10.0-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.10.0-beta_amd64.deb`.
+- **FabCompass_0.10.1-beta_amd64.AppImage**, for any distribution: make it executable
+  (`chmod +x FabCompass_0.10.1-beta_amd64.AppImage`) and open it. It updates itself.
+- **FabCompass_0.10.1-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.10.1-beta_amd64.deb`.
   This one doesn't update itself: you download new versions yourself.
 
 For machines connected with a USB cable your user must be in the `dialout` group:
