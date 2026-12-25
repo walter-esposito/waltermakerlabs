@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: la 0.10.1-beta con la grafica per il telefono, le code di stampa e la Kobra X in rete."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: la 0.11.0-beta con le lezioni a slide animate, dopo il telefono e la Kobra X in rete."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.10.1-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.1-beta)
+[**Scarica FabCompass 0.11.0-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.11.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [25 dicembre 2026: versione 0.11.0-beta, le lezioni diventano slide animate](#versione-0110-beta-le-lezioni-si-muovono)
 - [25 dicembre 2026: versione 0.10.1-beta, primo pezzo sulla Kobra X vera](#versione-0101-beta-la-kobra-x-stampa-davvero)
 - [25 dicembre 2026: versione 0.10.0-beta, grafica per il telefono, code di stampa e Kobra X in rete](#versione-0100-beta-la-grafica-per-il-telefono)
 - [23 dicembre 2026: versione 0.9.0-beta, FabCompass sempre acceso e dal telefono](#versione-090-beta-sempre-acceso-e-dal-telefono)
@@ -138,6 +139,19 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.11.0-beta: le lezioni si muovono
+
+- **Accademia con slide animate.** Tutte le 62 lezioni si aprono con disegni che si muovono e poche parole:
+  la fresa che gira fuori dalla linea, il raggio che va a fuoco, i supporti che si staccano. Partono da
+  sole, un tocco le mette in pausa. Il testo completo c'è ancora, sotto «Leggi tutti i dettagli».
+- **Un consiglio corretto.** La lezione CNC 8 diceva di rallentare se il bordo del pezzo è bruciato: è il
+  contrario. Bisogna avanzare più svelti o abbassare i giri.
+- **Luce della stampante.** Il pulsante si aggiorna da solo, anche se la luce si accende in un altro modo. L'ho provato
+  con una stampante simulata, non ancora sulla mia Kobra X.
+- **iPhone.** Toccando un campo la pagina non si ingrandisce più.
+
+Tutti i dettagli nella [pagina della 0.11.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.11.0-beta).
 
 ### Versione 0.10.1-beta: la Kobra X stampa davvero
 
@@ -702,8 +716,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.10.1-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.10.1-beta)
+1. Scarica **FabCompass_0.11.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.11.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -716,9 +730,9 @@ Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivan
 
 **Su Linux** (novità della 0.8.2-beta, non ancora provata su un PC vero) dalla stessa pagina scegli:
 
-- **FabCompass_0.10.1-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
-  (`chmod +x FabCompass_0.10.1-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
-- **FabCompass_0.10.1-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.10.1-beta_amd64.deb`.
+- **FabCompass_0.11.0-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
+  (`chmod +x FabCompass_0.11.0-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
+- **FabCompass_0.11.0-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.11.0-beta_amd64.deb`.
   Questo non si aggiorna da solo: le versioni nuove le scarichi tu.
 
 Per le macchine collegate col cavo USB il tuo utente deve stare nel gruppo `dialout`:
