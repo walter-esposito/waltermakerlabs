@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: with 0.12.0-beta you copy an object in 3D from a video taken with your phone."
+description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: with 0.13.0-beta the object you copied from a video can be made in wood too."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.12.0-beta for Windows and Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.12.0-beta)
+[**Download FabCompass 0.13.0-beta for Windows and Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.13.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [26 December 2026: version 0.13.0-beta, your copied object in wood too](#version-0130-beta-your-object-in-wood)
 - [26 December 2026: version 0.12.0-beta, copy an object with a video](#version-0120-beta-copy-an-object-with-a-video)
 - [25 December 2026: version 0.11.0-beta, lessons become animated slides](#version-0110-beta-lessons-that-move)
 - [25 December 2026: version 0.10.1-beta, first part on a real Kobra X](#version-0101-beta-the-kobra-x-really-prints)
@@ -143,6 +144,24 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.13.0-beta: your object in wood
+
+- **With the CNC.** The object copied from the video can be carved: one side in relief, or the whole thing in two halves
+  to glue together. If the board is too thin, the part shrinks by itself and the program tells you.
+- **With the laser.** The object becomes numbered slices to glue. Each one has the outline of the next engraved on it,
+  and two holes for sticks keep everything lined up.
+- **The sheet to print.** From the iPhone you can now print it, send it or save it to Photos. On the PC the button opens
+  it in the browser: before, in the installed program, it did nothing.
+- **Laser, all the ideas.** Only seven were shown: now there are gears, clock, city map, layered picture and name puzzle
+  too.
+- **CNC reliefs in about half the time.** The bit comes down fast where the wood is already gone.
+- **Academy.** Two new lessons with animated slides, one for the CNC and one for the laser.
+
+Toolpaths and sizes are checked by the tests and in simulation. I have not tried them on a real CNC or laser yet: the
+first time use scrap wood and stay near the machine.
+
+All the details are on the [0.13.0-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.13.0-beta).
 
 ### Version 0.12.0-beta: copy an object with a video
 
@@ -725,8 +744,8 @@ with FabCompass is the next step.
 
 ## How to install it
 
-1. Download **FabCompass_0.12.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.12.0-beta)
+1. Download **FabCompass_0.13.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.13.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -739,9 +758,9 @@ After installing it you no longer need to download it by hand: new versions arri
 
 **On Linux** (new in 0.8.2-beta, not yet tested on a real PC) choose from the same page:
 
-- **FabCompass_0.12.0-beta_amd64.AppImage**, for any distribution: make it executable
-  (`chmod +x FabCompass_0.12.0-beta_amd64.AppImage`) and open it. It updates itself.
-- **FabCompass_0.12.0-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.12.0-beta_amd64.deb`.
+- **FabCompass_0.13.0-beta_amd64.AppImage**, for any distribution: make it executable
+  (`chmod +x FabCompass_0.13.0-beta_amd64.AppImage`) and open it. It updates itself.
+- **FabCompass_0.13.0-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.13.0-beta_amd64.deb`.
   This one doesn't update itself: you download new versions yourself.
 
 For machines connected with a USB cable your user must be in the `dialout` group:
