@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: con la 0.13.0-beta l'oggetto copiato dal video lo rifai anche in legno."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: con la 0.14.0-beta le calibrazioni si preparano e si avviano dal telefono."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-26
+updatedDate: 2026-12-28
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Copertina: FabCompass beta 0.4.0, ex OrcaForge, gratis per sempre, stampa 3D, CNC e laser, con il logo arancione"
 tags:
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.13.0-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.13.0-beta)
+[**Scarica FabCompass 0.14.0-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.0-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [28 dicembre 2026: versione 0.14.0-beta, calibrazioni e ore di lavoro dal telefono](#versione-0140-beta-calibrazioni-e-ore-dal-telefono)
 - [26 dicembre 2026: versione 0.13.0-beta, il tuo oggetto copiato anche in legno](#versione-0130-beta-il-tuo-oggetto-in-legno)
 - [26 dicembre 2026: versione 0.12.0-beta, copi un oggetto con un video](#versione-0120-beta-copi-un-oggetto-con-un-video)
 - [25 dicembre 2026: versione 0.11.0-beta, le lezioni diventano slide animate](#versione-0110-beta-le-lezioni-si-muovono)
@@ -141,6 +142,22 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.14.0-beta: calibrazioni e ore dal telefono
+
+- **Quanto ha lavorato ogni macchina.** Sotto la telecamera vedi ore di stampa, kg di filamento e bobine caricate. Per
+  CNC e laser vedi ore, numero di lavori, controlli fatti e, se la macchina lo comunica, l'utensile montato.
+- **Le calibrazioni.** Un ingranaggio accanto allo stato della stampante: scegli la bobina, prepari la prova, la avvii.
+  A stampa finita scegli il pezzo migliore e il valore resta salvato.
+- **CNC e laser.** L'ingranaggio apre i controlli da fare, con la guida di ognuno.
+
+Le stampanti con Klipper e la Snapmaker U1 danno i totali veri. Bambu Lab e Anycubic non li mandano sulla rete di casa:
+li conta FabCompass, e tu puoi scrivere una volta le ore che leggi sul display.
+
+Ho aperto queste pagine con le mie macchine vere, ma non ho ancora stampato una prova di calibrazione avviata dal
+telefono.
+
+Tutti i dettagli nella [pagina della 0.14.0-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.0-beta).
 
 ### Versione 0.13.0-beta: il tuo oggetto in legno
 
@@ -753,8 +770,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.13.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.13.0-beta)
+1. Scarica **FabCompass_0.14.0-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.0-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -767,9 +784,9 @@ Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivan
 
 **Su Linux** (novità della 0.8.2-beta, non ancora provata su un PC vero) dalla stessa pagina scegli:
 
-- **FabCompass_0.13.0-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
-  (`chmod +x FabCompass_0.13.0-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
-- **FabCompass_0.13.0-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.13.0-beta_amd64.deb`.
+- **FabCompass_0.14.0-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
+  (`chmod +x FabCompass_0.14.0-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
+- **FabCompass_0.14.0-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.14.0-beta_amd64.deb`.
   Questo non si aggiorna da solo: le versioni nuove le scarichi tu.
 
 Per le macchine collegate col cavo USB il tuo utente deve stare nel gruppo `dialout`:
