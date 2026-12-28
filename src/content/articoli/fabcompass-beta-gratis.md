@@ -1,6 +1,6 @@
 ---
 title: "FabCompass (ex OrcaForge): stampa 3D, CNC e laser in un programma"
-description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: con la 0.14.0-beta le calibrazioni si preparano e si avviano dal telefono."
+description: "FabCompass (prima OrcaForge), stampa 3D, CNC e laser gratis e guidati: con la 0.14.1-beta arriva anche sui Mac con chip Apple."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
@@ -30,12 +30,13 @@ per sempre, e il codice è aperto a tutti. La prima beta pubblica è uscita il 3
 > Ti chiedo solo una cosa: **[iscriviti al canale YouTube Walter Maker Labs](https://www.youtube.com/@waltermakerlabs)**,
 > dove provo le macchine che uso davvero e racconto come va avanti il programma.
 
-[**Scarica FabCompass 0.14.0-beta per Windows e Linux**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.0-beta)
+[**Scarica FabCompass 0.14.1-beta per Windows, Linux e Mac**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.1-beta)
 &middot; [Codice sorgente su GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [Guarda FabCompass in nove immagini](#fabcompass-in-nove-immagini)
 
 **Aggiornamenti**
 
+- [28 dicembre 2026: versione 0.14.1-beta, arriva il Mac e «Annulla» annulla davvero](#versione-0141-beta-arriva-il-mac)
 - [28 dicembre 2026: versione 0.14.0-beta, calibrazioni e ore di lavoro dal telefono](#versione-0140-beta-calibrazioni-e-ore-dal-telefono)
 - [26 dicembre 2026: versione 0.13.0-beta, il tuo oggetto copiato anche in legno](#versione-0130-beta-il-tuo-oggetto-in-legno)
 - [26 dicembre 2026: versione 0.12.0-beta, copi un oggetto con un video](#versione-0120-beta-copi-un-oggetto-con-un-video)
@@ -142,6 +143,21 @@ cloud.
 ## Aggiornamenti
 
 Le novità di ogni versione, dalla più recente.
+
+### Versione 0.14.1-beta: arriva il Mac
+
+- **Da aggiornare subito.** Nel programma installato, alla domanda «Sicuro?» il comando partiva anche con «Annulla»,
+  per esempio avviando o fermando una stampa. Era un mio errore, presente dalla 0.7.0. Ora «Annulla» lo ferma davvero.
+  Nel browser e sul telefono il problema non c'era.
+- **OrcaSlicer 2.5.** Con l'ultimo OrcaSlicer appena scaricato le stampe non si preparavano, perché è cambiato il
+  formato dei profili delle stampanti. Ora i profili ufficiali sono dentro FabCompass.
+- **FabCompass per Mac.** Funziona sui Mac con chip Apple (M1 o successivo) e macOS 14 o più recente. Come si installa
+  è spiegato [più sotto](#come-installarlo).
+
+L'ho provato su un Mac virtuale, dove si installa, si apre e prepara le stampe. Con una stampante, una CNC o un laser
+veri collegati a un Mac non l'ho ancora provato: se lo fai tu, raccontami com'è andata.
+
+Tutti i dettagli nella [pagina della 0.14.1-beta](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.1-beta).
 
 ### Versione 0.14.0-beta: calibrazioni e ore dal telefono
 
@@ -770,8 +786,8 @@ con FabCompass sarà il prossimo passo.
 
 ## Come installarlo
 
-1. Scarica **FabCompass_0.14.0-beta_x64-setup.exe** dalla
-   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.0-beta)
+1. Scarica **FabCompass_0.14.1-beta_x64-setup.exe** dalla
+   [pagina del rilascio](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.1-beta)
    (Windows 10 e 11, 64 bit) e avvialo.
 2. Windows potrebbe mostrare **«Windows ha protetto il PC»**: succede perché il programma non è
    ancora firmato. Clicca **Ulteriori informazioni** e poi **Esegui comunque**.
@@ -784,16 +800,22 @@ Dopo l'installazione non serve più scaricarlo a mano: le versioni nuove arrivan
 
 **Su Linux** (novità della 0.8.2-beta, non ancora provata su un PC vero) dalla stessa pagina scegli:
 
-- **FabCompass_0.14.0-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
-  (`chmod +x FabCompass_0.14.0-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
-- **FabCompass_0.14.0-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.14.0-beta_amd64.deb`.
+- **FabCompass_0.14.1-beta_amd64.AppImage**, per qualsiasi distribuzione: rendilo eseguibile
+  (`chmod +x FabCompass_0.14.1-beta_amd64.AppImage`) e aprilo. Si aggiorna da solo.
+- **FabCompass_0.14.1-beta_amd64.deb**, per Debian, Ubuntu e Mint: `sudo apt install ./FabCompass_0.14.1-beta_amd64.deb`.
   Questo non si aggiorna da solo: le versioni nuove le scarichi tu.
 
 Per le macchine collegate col cavo USB il tuo utente deve stare nel gruppo `dialout`:
 `sudo usermod -aG dialout $USER`, poi esci e rientra. Se qualcosa non va, il registro è in
 `~/.orcaforge/logs/engine.log`.
 
-**macOS arriverà appena si esce dalla beta.**
+**Su Mac** (novità della 0.14.1-beta, non ancora provata con macchine vere) serve un chip Apple, M1 o successivo, e
+macOS 14 o più recente:
+
+1. Scarica **FabCompass_0.14.1-beta_aarch64.dmg** dalla stessa pagina, aprilo e trascina FabCompass in Applicazioni.
+2. La prima volta il Mac lo blocca, perché non ha la firma a pagamento di Apple. Chiudi l'avviso, apri **Impostazioni di
+   Sistema → Privacy e sicurezza**, scorri in basso e premi **Apri comunque**.
+3. Quando chiede il permesso per la rete locale, rispondi **Consenti**: serve a trovare le tue macchine.
 
 ## Software libero
 
