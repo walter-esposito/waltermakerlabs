@@ -4,7 +4,7 @@ description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and 
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-28
+updatedDate: 2026-12-29
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -776,6 +776,14 @@ with FabCompass is the next step.
 
 ## How to install it
 
+Each system has a video of about a minute, without sound, from download to first launch.
+
+### Windows
+
+<video controls preload="none" playsinline poster="/video/fabcompass/installazione-windows-en.jpg" width="1920" height="1080" aria-label="How to install FabCompass on Windows">
+  <source src="/video/fabcompass/installazione-windows-en.mp4" type="video/mp4">
+</video>
+
 1. Download **FabCompass_0.14.1-beta_x64-setup.exe** from the
    [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.14.1-beta)
    (Windows 10 and 11, 64-bit) and run it.
@@ -788,7 +796,13 @@ with FabCompass is the next step.
 
 After installing it you no longer need to download it by hand: new versions arrive by themselves.
 
-**On Linux** (new in 0.8.2-beta, not yet tested on a real PC) choose from the same page:
+### Linux
+
+<video controls preload="none" playsinline poster="/video/fabcompass/installazione-linux-en.jpg" width="1920" height="1080" aria-label="How to install FabCompass on Linux">
+  <source src="/video/fabcompass/installazione-linux-en.mp4" type="video/mp4">
+</video>
+
+New in 0.8.2-beta, tested on a virtual Ubuntu 24.04 and not yet on a real PC. From the same page choose:
 
 - **FabCompass_0.14.1-beta_amd64.AppImage**, for any distribution: make it executable
   (`chmod +x FabCompass_0.14.1-beta_amd64.AppImage`) and open it. It updates itself.
@@ -799,12 +813,18 @@ For machines connected with a USB cable your user must be in the `dialout` group
 `sudo usermod -aG dialout $USER`, then log out and back in. If something goes wrong, the log is in
 `~/.orcaforge/logs/engine.log`.
 
-**On Mac** (new in 0.14.1-beta, not yet tested with real machines) you need an Apple chip, M1 or later, and macOS 14 or
+### Mac
+
+<video controls preload="none" playsinline poster="/video/fabcompass/installazione-mac-en.jpg" width="1920" height="1080" aria-label="How to install FabCompass on a Mac">
+  <source src="/video/fabcompass/installazione-mac-en.mp4" type="video/mp4">
+</video>
+
+New in 0.14.1-beta, not yet tested with real machines. You need an Apple chip, M1 or later, and macOS 14 or
 newer:
 
 1. Download **FabCompass_0.14.1-beta_aarch64.dmg** from the same page, open it and drag FabCompass into Applications.
 2. The first time your Mac blocks it, because it doesn't have Apple's paid signature. Close the warning, open **System
-   Settings → Privacy & Security**, scroll down and press **Open Anyway**.
+   Settings → Privacy & Security**, scroll down and press **Open Anyway**. Confirm and type your Mac password.
 3. When it asks for local network permission, answer **Allow**: it is needed to find your machines.
 
 ## Free software
