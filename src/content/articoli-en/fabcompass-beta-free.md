@@ -1,10 +1,10 @@
 ---
 title: "FabCompass (formerly OrcaForge): free 3D printing, CNC and laser"
-description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: with 0.15.0-beta you choose your map's borders on a real map."
+description: "FabCompass (formerly OrcaForge), free guided 3D printing, CNC and laser: with 0.16.0-beta your phone alerts you when a print finishes."
 categoria: stampa-3d
 tipo: progetto
 pubDate: 2026-12-03
-updatedDate: 2026-12-31
+updatedDate: 2027-01-01
 cover: ../../assets/fabcompass-beta-rilascio.jpg
 coverAlt: "Cover: FabCompass beta 0.4.0, formerly OrcaForge, free forever, 3D printing, CNC and laser, with the orange logo"
 originale: fabcompass-beta-gratis
@@ -32,12 +32,13 @@ will stay free forever, and the code is open to everyone. The first public beta 
 > **[subscribe to the Walter Maker Labs YouTube channel](https://www.youtube.com/@waltermakerlabs)**,
 > where I test the machines I really use and show how the program is coming along.
 
-[**Download FabCompass 0.15.0-beta for Windows, Linux and Mac**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.15.0-beta)
+[**Download FabCompass 0.16.0-beta for Windows, Linux and Mac**](https://github.com/walter-esposito/fabcompass/releases/tag/v0.16.0-beta)
 &middot; [Source code on GitHub](https://github.com/walter-esposito/fabcompass)
 &middot; [See FabCompass in nine pictures](#fabcompass-in-nine-pictures)
 
 **Updates**
 
+- [1 January 2027: version 0.16.0-beta, your phone alerts you](#version-0160-beta-your-phone-alerts-you)
 - [31 December 2026: version 0.15.0-beta, choose the borders on a real map](#version-0150-beta-choose-the-borders-of-your-map)
 - [28 December 2026: version 0.14.1-beta, the Mac arrives and “Cancel” really cancels](#version-0141-beta-the-mac-arrives)
 - [28 December 2026: version 0.14.0-beta, calibrations and working hours on the phone](#version-0140-beta-calibrations-and-hours-on-the-phone)
@@ -147,6 +148,26 @@ them and your photos never leave your home. No subscriptions, no cloud.
 ## Updates
 
 What changed in each version, newest first.
+
+### Version 0.16.0-beta: your phone alerts you
+
+Notifications now arrive on your phone, even with FabCompass closed and away from home:
+
+- **job finished**, for 3D prints and for CNC and laser jobs started from FabCompass;
+- **problems and pauses**: errors, filament run-out, colour change, tool to change;
+- **spaghetti**: the camera sees the print failing;
+- **machine gone** from the network while it was working.
+
+To turn them on, connect your phone from the “Server and phone” page, open FabCompass from the icon on your Home Screen,
+tap the bell and press **Turn on notifications**. On iPhone you need iOS 16.4 or later.
+
+**Spaghetti detection** can now start by itself with every print and, if you want, pause it too. It needs light, and it
+is a help, not a guarantee. The pictures never leave your PC and the text of the notifications travels encrypted.
+
+So far I tested it with a simulated printer and notifications really delivered to a browser. A real phone and a print
+that really fails are still missing: if it happens to you, tell me how it went.
+
+All the details are on the [0.16.0-beta page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.16.0-beta).
 
 ### Version 0.15.0-beta: choose the borders of your map
 
@@ -801,8 +822,8 @@ Each system has a video of about a minute, without sound, from download to first
   <source src="/video/fabcompass/installazione-windows-en.mp4" type="video/mp4">
 </video>
 
-1. Download **FabCompass_0.15.0-beta_x64-setup.exe** from the
-   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.15.0-beta)
+1. Download **FabCompass_0.16.0-beta_x64-setup.exe** from the
+   [release page](https://github.com/walter-esposito/fabcompass/releases/tag/v0.16.0-beta)
    (Windows 10 and 11, 64-bit) and run it.
 2. Windows may show **"Windows protected your PC"**: it happens because the program is not signed
    yet. Click **More info** and then **Run anyway**.
@@ -821,9 +842,9 @@ After installing it you no longer need to download it by hand: new versions arri
 
 New in 0.8.2-beta, tested on a virtual Ubuntu 24.04 and not yet on a real PC. From the same page choose:
 
-- **FabCompass_0.15.0-beta_amd64.AppImage**, for any distribution: make it executable
-  (`chmod +x FabCompass_0.15.0-beta_amd64.AppImage`) and open it. It updates itself.
-- **FabCompass_0.15.0-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.15.0-beta_amd64.deb`.
+- **FabCompass_0.16.0-beta_amd64.AppImage**, for any distribution: make it executable
+  (`chmod +x FabCompass_0.16.0-beta_amd64.AppImage`) and open it. It updates itself.
+- **FabCompass_0.16.0-beta_amd64.deb**, for Debian, Ubuntu and Mint: `sudo apt install ./FabCompass_0.16.0-beta_amd64.deb`.
   This one doesn't update itself: you download new versions yourself.
 
 For machines connected with a USB cable your user must be in the `dialout` group:
@@ -839,7 +860,7 @@ For machines connected with a USB cable your user must be in the `dialout` group
 New in 0.14.1-beta, not yet tested with real machines. You need an Apple chip, M1 or later, and macOS 14 or
 newer:
 
-1. Download **FabCompass_0.15.0-beta_aarch64.dmg** from the same page, open it and drag FabCompass into Applications.
+1. Download **FabCompass_0.16.0-beta_aarch64.dmg** from the same page, open it and drag FabCompass into Applications.
 2. The first time your Mac blocks it, because it doesn't have Apple's paid signature. Close the warning, open **System
    Settings → Privacy & Security**, scroll down and press **Open Anyway**. Confirm and type your Mac password.
 3. When it asks for local network permission, answer **Allow**: it is needed to find your machines.
